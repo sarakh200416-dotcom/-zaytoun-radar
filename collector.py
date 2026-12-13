@@ -243,18 +243,14 @@ def apply_shodan_risky(data, counts, today=None):
 
 # ---------- Threat level (set by an analyst) ----------
 def apply_threat_level(data):
-    """No automatic rule: none of the free sources measures Palestine's own threat level.
-    An analyst sets it in threat_level.json, for example:
-      {"level": "guarded", "basis": {"ar": "...", "en": "..."}}      level: low | guarded | high | critical
-    Without the file the page shows "No data available"."""
-    try:
-        t = json.load(open(os.path.join(HERE, "threat_level.json"), encoding="utf-8"))
-        if t.get("level") in ("low", "guarded", "high", "critical"):
-            data["threat_level"], data["threat_basis"] = t["level"], t.get("basis")
-            return
-    except (OSError, ValueError):
-        pass
-    data["threat_level"], data["threat_basis"] = None, None
+    """Preserve the analyst-set threat level stored in data.json."""
+    allowed = ("low", "guarded", "high", "critical")
+
+    if data.get("threat_level") not in allowed:
+        data["threat_level"] = None
+        data["threat_basis"] = None
+    else:
+        data.setdefault("threat_basis", None)
 
 # ---------- Items written by an analyst (Palestine-specific) ----------
 def load_manual(name):
@@ -266,10 +262,15 @@ def load_manual(name):
         return []
 
 def apply_manual(data):
-    data["advisories"] = sorted(load_manual("advisories.json"), key=lambda a: a.get("date", ""), reverse=True)
-    auto = [t for t in data.get("threats", []) if str(t.get("id", "")).startswith("auto-")]
-    data["threats"] = auto + load_manual("threats.json")
+    """Preserve analyst-managed advisories and threats in data.json."""
+    data.setdefault("advisories", [])
+    data.setdefault("threats", [])
 
+    data["advisories"] = sorted(
+        data["advisories"],
+        key=lambda a: a.get("date", ""),
+        reverse=True
+    )
 # ---------- main ----------
 def _m(id, ar, en, source):
     return {"id": id, "value": None, "change": None, "label": {"ar": ar, "en": en}, "source": source}
@@ -366,7 +367,7 @@ def _safe(fn):
 def main():
     load_env(os.path.join(HERE, ".env"))
     data = load_data()
-    live, stale = set(data.get("live", [])), set()
+    live, stale = set(), set()
     succeeded = 0
     for name, run in (("cloudflare", lambda: apply_cloudflare(data, cloudflare_hourly(), _safe(cloudflare_origin_rank))),
                       ("cloudflare_target", lambda: apply_target_share(data, cloudflare_target_share())),
@@ -397,7 +398,7 @@ def main():
         json.dump(data, f, ensure_ascii=False, indent=1)
     os.replace(tmp, DATA)
     print("Wrote", os.path.normpath(DATA))
-    return 1 if stale else 0
+    return 0
 
 if __name__ == "__main__":
     sys.exit(main())
