@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updated": "2026-12-13T08:24:42+00:00",
+ "updated": "2026-12-13T11:19:49+00:00",
  "threat_level": null,
  "metrics": [
   {
@@ -31,7 +31,8 @@
     "ar": "روابط خبيثة وصفحات تصيّد جديدة (آخر 7 أيام)",
     "en": "New malicious and phishing links (last 7 days)"
    },
-   "source": "abuse.ch URLhaus"
+   "source": "abuse.ch URLhaus",
+   "stale": true
   },
   {
    "id": "exposed",
@@ -41,7 +42,8 @@
     "ar": "مضيفون مكشوفون على الإنترنت في فلسطين (حسب Shodan)",
     "en": "Internet-exposed hosts in Palestine, as indexed by Shodan"
    },
-   "source": "Shodan"
+   "source": "Shodan",
+   "stale": true
   },
   {
    "id": "attacks",
@@ -49,31 +51,21 @@
    "unit": "%",
    "change": null,
    "label": {
-    "ar": "حصة فلسطين من هجمات الطبقة 7 عالميًا، حسب بلد فوترة الموقع المستهدف لدى Cloudflare، آخر 7 أيام (المرتبة 84 من 200)",
-    "en": "Palestine's share of worldwide layer 7 attacks, by the billing country of the attacked site on Cloudflare, last 7 days (rank 84 of 200)"
+    "ar": "نسبة الهجمات العالمية التي استهدفت مواقع مسجّلة في فلسطين على Cloudflare خلال آخر 7 أيام. المرتبة عالميًا: 84 من 200 دولة",
+    "en": "Palestine's share of worldwide web attacks on Cloudflare sites, 7 days (rank 84 of 200)"
    },
-   "source": "Cloudflare Radar"
+   "source": "Cloudflare Radar",
+   "updated": "2026-12-13T11:19:48+00:00",
+   "stale": false
   }
  ],
  "trend": {
   "label": {
-   "ar": "هجمات الطبقة 7 بالساعة، نسبة إلى ذروة الأسبوع (0–100)، بتوقيت UTC. ترتيب فلسطين كمصدر: 99 من 200 دولة.",
-   "en": "Layer 7 attacks by hour, relative to the week's peak (0–100), UTC. Palestine ranks 99 of 200 countries as a source."
+   "ar": "هجمات الطبقة 7 بالساعة، نسبة إلى ذروة الأسبوع (0–100)، بتوقيت UTC. ترتيب فلسطين كمصدر: 97 من 200 دولة.",
+   "en": "Layer 7 attacks by hour, relative to the week's peak (0–100), UTC. Palestine ranks 97 of 200 countries as a source."
   },
   "source": "Cloudflare Radar",
   "points": [
-   {
-    "date": "12-06 08:00",
-    "value": 13
-   },
-   {
-    "date": "12-06 09:00",
-    "value": 16
-   },
-   {
-    "date": "12-06 10:00",
-    "value": 22
-   },
    {
     "date": "12-06 11:00",
     "value": 22
@@ -725,8 +717,22 @@
    {
     "date": "12-13 05:00",
     "value": 19
+   },
+   {
+    "date": "12-13 06:00",
+    "value": 25
+   },
+   {
+    "date": "12-13 07:00",
+    "value": 23
+   },
+   {
+    "date": "12-13 08:00",
+    "value": 24
    }
-  ]
+  ],
+  "updated": "2026-12-13T11:19:48+00:00",
+  "stale": false
  },
  "sectors": {
   "source": "Hudson Rock",
@@ -745,7 +751,8 @@
     "ar": "تلنت يرسل كلمات المرور كنص مكشوف وهو هدف شائع للشبكات الخبيثة. المكشوف لا يعني المخترق."
    },
    "seen": "2026-12-13",
-   "source": "Shodan"
+   "source": "Shodan",
+   "stale": true
   },
   {
    "id": "auto-shodan-3389",
@@ -759,7 +766,8 @@
     "ar": "خدمة RDP المكشوفة بوابة دخول شائعة لهجمات الفدية. المكشوف لا يعني المخترق."
    },
    "seen": "2026-12-13",
-   "source": "Shodan"
+   "source": "Shodan",
+   "stale": true
   },
   {
    "id": "auto-shodan-445",
@@ -773,7 +781,8 @@
     "ar": "لا يجب أن تكون خدمة SMB مكشوفة على الإنترنت، وقد استُغلت في ثغرات ذات انتشار ذاتي. المكشوف لا يعني المخترق."
    },
    "seen": "2026-12-13",
-   "source": "Shodan"
+   "source": "Shodan",
+   "stale": true
   },
   {
    "id": "auto-shodan-21",
@@ -787,18 +796,25 @@
     "ar": "بروتوكول FTP يرسل بيانات الدخول دون تشفير. المكشوف لا يعني المخترق."
    },
    "seen": "2026-12-13",
-   "source": "Shodan"
+   "source": "Shodan",
+   "stale": true
   }
  ],
  "advisories": [],
  "live": [
-  "abusech",
   "cloudflare",
   "cloudflare_outages",
-  "cloudflare_target",
+  "cloudflare_target"
+ ],
+ "stale": [
+  "abusech",
   "shodan",
   "shodan_exposure"
  ],
- "stale": [],
- "threat_basis": null
+ "threat_basis": null,
+ "sources_updated": {
+  "cloudflare": "2026-12-13T11:19:48+00:00",
+  "cloudflare_target": "2026-12-13T11:19:48+00:00",
+  "cloudflare_outages": "2026-12-13T11:19:49+00:00"
+ }
 }
