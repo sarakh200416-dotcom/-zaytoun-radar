@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Zaytoun Radar</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+[hidden]{display:none!important}
+body{margin:0}
+/* Layout: one column, summary first (threat level + five figures), then trend and sectors side by side, then campaigns, advisories, sign-up. */
+:root{
+  --bg:#f3f5f1; --surface:#fbfcfa; --ink:#18221b; --ink-2:#4a5a4f; --line:#d9dfd5;
+  --accent:#3d6b3a; --accent-soft:#dfe9dc; --on-accent:#ffffff;
+  --lvl-low:#2f7d4a; --lvl-guarded:#b7791f; --lvl-high:#c2571a; --lvl-critical:#b42323;
+  --grid:#e4e9e0;
+  --font:"IBM Plex Sans Arabic","IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#101612; --surface:#171f19; --ink:#e7ede8; --ink-2:#a4b2a8; --line:#2b372e;
+  --accent:#8fc28a; --accent-soft:#233325; --on-accent:#101612;
+  --lvl-low:#5cc17f; --lvl-guarded:#e0a93f; --lvl-high:#ee8a4a; --lvl-critical:#f07070; --grid:#222d25; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#101612; --surface:#171f19; --ink:#e7ede8; --ink-2:#a4b2a8; --line:#2b372e;
+  --accent:#8fc28a; --accent-soft:#233325; --on-accent:#101612;
+  --lvl-low:#5cc17f; --lvl-guarded:#e0a93f; --lvl-high:#ee8a4a; --lvl-critical:#f07070; --grid:#222d25; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--font);font-size:15px;line-height:1.6;
+  padding-block:0 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1080px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
+h1,h2,h3,p{margin:0}
+h2{font-size:17px;font-weight:600;text-wrap:balance}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate;display:inline-block}
+.src{font-size:12px;color:var(--ink-2)}
+.level #updated{white-space:pre-line}
+.nodata{color:var(--ink-2);font-size:13px;margin:0}
+.metric .v.empty{font-family:var(--font);font-size:15px;color:var(--ink-2);padding:6px 0}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding-top:20px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand svg{flex:none}
+.brand b{font-size:18px;font-weight:700}
+.brand span{font-size:12px;color:var(--ink-2);display:block;line-height:1.2}
+.tools{display:flex;gap:8px}
+button,.btn{font:inherit;font-size:13px;font-weight:500;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:6px 12px;border-radius:6px;cursor:pointer}
+button:hover{border-color:var(--accent)}
+.banner{background:var(--accent-soft);border:1px solid var(--line);border-radius:6px;padding:8px 12px;font-size:13px}
+.err{background:var(--surface);border:1px solid var(--lvl-critical);border-radius:6px;padding:12px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:18px;min-width:0}
+.top{display:flex;flex-direction:column;gap:20px}
+.level{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px 40px;align-items:center}
+.level>h2,.level>.name{grid-column:1}
+.level>.meter,.level>.scale,.level>.src{grid-column:2}
+.level>.meter{grid-row:1;align-self:end}
+.level>.scale{grid-row:2}
+.level>.src{grid-row:3}
+.level .name{font-size:30px;font-weight:700;line-height:1.1}
+.meter{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
+.meter i{height:8px;border-radius:2px;background:var(--grid);display:block}
+.meter i.on{background:var(--c)}
+.scale{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;font-size:11px;color:var(--ink-2)}
+.scale span.cur{color:var(--ink);font-weight:600}
+.metrics{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border:1px solid var(--line);border-radius:8px;background:var(--surface);overflow:hidden}
+.metric{padding:16px;display:flex;flex-direction:column;gap:4px;border-inline-end:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 -1px -1px 0}
+.metric .v{font-size:26px;font-weight:500;font-family:var(--mono);line-height:1.15}
+.metric .l{font-size:13px;line-height:1.4;flex:1}
+.chg{font-size:12px;font-family:var(--mono);color:var(--ink-2)}
+.chg.up{color:var(--lvl-high)} .chg.down{color:var(--lvl-low)}
+.row{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:20px}
+.head{display:flex;flex-direction:column;gap:2px;margin-bottom:14px}
+.chart{position:relative;direction:ltr}
+.chart svg{width:100%;height:auto;display:block;touch-action:pan-y}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:12px;padding:6px 8px;border-radius:4px;white-space:nowrap;transform:translate(-50%,-110%);z-index:2}
+.bars{display:flex;flex-direction:column;gap:14px}
+.bar .t{display:flex;justify-content:space-between;gap:8px;font-size:13px;margin-bottom:4px}
+.bar .track{height:12px;background:var(--grid);border-radius:4px;overflow:hidden}
+.bar .fill{height:100%;background:var(--accent);border-radius:4px;min-width:2px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.card{border:1px solid var(--line);border-radius:6px;padding:14px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.card h3{font-size:14px;font-weight:600;line-height:1.4}
+.card p{font-size:13px;color:var(--ink-2)}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;align-self:flex-start}
+.pill::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c)}
+.sev-low{--c:var(--lvl-low)} .sev-medium,.sev-guarded{--c:var(--lvl-guarded)} .sev-high{--c:var(--lvl-high)} .sev-critical{--c:var(--lvl-critical)}
+.tblwrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:13px}
+th,td{text-align:start;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;font-weight:600;color:var(--ink-2)}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;align-items:end}
+label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:500}
+input,select{font:inherit;font-size:14px;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);min-width:0}
+.go{background:var(--accent);color:var(--on-accent);border-color:var(--accent);padding:9px 14px;font-weight:600}
+.msg{grid-column:1/-1;font-size:13px}
+.chan{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+footer{font-size:12px;color:var(--ink-2);display:flex;flex-direction:column;gap:4px}
+@media (max-width:900px){.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.metric:last-child{grid-column:1/-1}}
+@media (max-width:820px){.row{grid-template-columns:minmax(0,1fr)}.level{grid-template-columns:minmax(0,1fr)}.level>*{grid-column:1!important;grid-row:auto!important}}
+@media (prefers-reduced-motion:no-preference){.bar .fill{transition:width .4s ease}}
+</style>
+
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="15" fill="none" stroke="var(--accent)" stroke-width="2"/><circle cx="17" cy="17" r="9" fill="none" stroke="var(--accent)" stroke-width="1.5" opacity=".6"/><path d="M17 17 L27 8" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"/><circle cx="17" cy="17" r="2.5" fill="var(--accent)"/></svg>
+      <div><b id="brand">Zaytoun Radar</b><span id="tag"></span></div>
+    </div>
+    <div class="tools">
+      <button id="lang" type="button"></button>
+      <button id="theme" type="button"></button>
+    </div>
+  </header>
+
+  <div id="banner" class="banner" hidden></div>
+  <div id="error" class="err" hidden></div>
+
+  <section class="top" aria-labelledby="lvl-h">
+    <div class="panel level">
+      <h2 id="lvl-h"></h2>
+      <div class="name" id="lvl-name"></div>
+      <div class="meter" id="meter" aria-hidden="true"></div>
+      <div class="scale" id="scale"></div>
+      <p class="src" id="updated"></p>
+    </div>
+    <div class="metrics" id="metrics"></div>
+  </section>
+
+  <section class="row">
+    <div class="panel">
+      <div class="head"><h2 id="trend-h"></h2><span class="src" id="trend-src"></span></div>
+      <div class="chart" id="chart"></div>
+    </div>
+    <div class="panel">
+      <div class="head"><h2 id="sec-h"></h2><span class="src" id="sec-src"></span></div>
+      <div class="bars" id="bars"></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="head"><h2 id="thr-h"></h2></div>
+    <div class="cards" id="threats"></div>
+  </section>
+
+  <section class="panel">
+    <div class="head"><h2 id="adv-h"></h2></div>
+    <div class="tblwrap"><table><thead><tr id="adv-head"></tr></thead><tbody id="adv"></tbody></table></div>
+  </section>
+
+  <section class="panel">
+    <div class="head"><h2 id="sub-h"></h2><span class="src" id="sub-p"></span></div>
+    <form id="form" novalidate>
+      <label for="email"><span id="l-email"></span><input id="email" type="email" autocomplete="email" required></label>
+      <label for="sector"><span id="l-sector"></span><select id="sector"></select></label>
+      <label for="alang"><span id="l-alang"></span><select id="alang"><option value="ar">العربية</option><option value="en">English</option></select></label>
+      <button class="go" type="submit" id="submit"></button>
+      <p class="msg" id="formmsg" role="status"></p>
+    </form>
+    <div class="chan" id="chan">
+      <a class="btn" href="https://t.me/" id="tg" target="_blank" rel="noopener"></a>
+      <a class="btn" href="https://whatsapp.com/" id="wa" target="_blank" rel="noopener"></a>
+    </div>
+  </section>
+
+  <footer>
+    <span id="credits"></span>
+    <span id="legal"></span>
+  </footer>
+</div>
+
+<script>
+const T = {
+  ar: {
+    dir:'rtl', lang:'English', theme:'الوضع', tag:'رصد يومي للتهديدات السيبرانية في فلسطين',
+    nodata:'لا توجد بيانات متاحة',
+    sample:'بيانات تجريبية لمراجعة التصميم فقط. هذه ليست قياسات حقيقية.',
+    sampleLive:'بيانات تجريبية، باستثناء المصادر الحية: ',
+    lvl:'مستوى التهديد الوطني', updated:'آخر تحديث', source:'المصدر',
+    levels:{low:'منخفض',guarded:'حذر',high:'مرتفع',critical:'حرج'},
+    trend:'حركة هجمات صادرة من الشبكات الفلسطينية، آخر 7 أيام', sectors:'الحسابات المسرّبة حسب القطاع', thr:'ما يتابعه المحللون الآن', seen:'التاريخ',
+    adv:'التنبيهات', cols:['التاريخ','المستوى','التنبيه','الفئة المعنية','ما يجب فعله'],
+    sub:'اشترك في التنبيهات', subp:'نرسل تنبيهًا عند وقوع تهديد يخص قطاعك. يمكنك إلغاء الاشتراك بنقرة واحدة.',
+    email:'البريد الإلكتروني', sector:'القطاع', alang:'لغة التنبيه', go:'اشترك',
+    sectorsAll:'كل القطاعات', tg:'قناة تيليجرام', wa:'مجموعة واتساب',
+    bad:'أدخل بريدًا إلكترونيًا صحيحًا.', notconn:'نموذج الاشتراك غير موصول بخدمة البريد بعد. لم يُرسل شيء.',
+    creditsLabel:'المصادر:',
+    legal:'تُنشر المجاميع فقط. لا تظهر هنا أسماء أو بريد أو كلمات مرور.',
+    fail:'البيانات غير متاحة مؤقتًا.', sev:{low:'منخفض',medium:'متوسط',high:'مرتفع'},
+    vsweek:'عن الأسبوع الماضي', points:'نقطة', idx:'المؤشر'
+  },
+  en: {
+    dir:'ltr', lang:'العربية', theme:'Theme', tag:'Daily cyber-threat watch for Palestine',
+    nodata:'No data available',
+    sample:'Sample data for layout review only. These are not real measurements.',
+    sampleLive:'Sample data, except these live sources: ',
+    lvl:'National threat level', updated:'Last updated', source:'Source',
+    levels:{low:'Low',guarded:'Guarded',high:'High',critical:'Critical'},
+    trend:'Attack traffic from Palestinian networks, last 7 days', sectors:'Leaked accounts by sector', thr:'What analysts are tracking now', seen:'Date',
+    adv:'Advisories', cols:['Date','Level','Advisory','Who is affected','What to do'],
+    sub:'Get alerts', subp:'We send an alert when a threat affects your sector. Unsubscribe with one click.',
+    email:'Email', sector:'Sector', alang:'Alert language', go:'Subscribe',
+    sectorsAll:'All sectors', tg:'Telegram channel', wa:'WhatsApp group',
+    bad:'Enter a valid email address.', notconn:'The sign-up form is not connected to an email service yet. Nothing was sent.',
+    creditsLabel:'Sources:',
+    legal:'Totals only. No names, emails or passwords appear here.',
+    fail:'Data is temporarily unavailable.', sev:{low:'Low',medium:'Medium',high:'High'},
+    vsweek:'vs. last week', points:'', idx:'Index'
+  }
+};
+const LIVE_NAMES={cloudflare:'Cloudflare Radar (CC BY-NC 4.0)',abusech:'abuse.ch URLhaus',hudsonrock:'Hudson Rock',shodan:'Shodan',shodan_exposure:'Shodan',cisa:'CISA KEV',cloudflare_industries:'Cloudflare Radar (CC BY-NC 4.0)',cloudflare_outages:'Cloudflare Radar (CC BY-NC 4.0)',cloudflare_target:'Cloudflare Radar (CC BY-NC 4.0)'};
+const SECTOR_OPTS=[{id:'gov',label:{ar:'حكومي',en:'Government'}},{id:'edu',label:{ar:'تعليم',en:'Education'}},{id:'bank',label:{ar:'بنوك ومحافظ إلكترونية',en:'Banks and e-wallets'}},{id:'telco',label:{ar:'اتصالات',en:'Telecom'}},{id:'other',label:{ar:'قطاعات أخرى',en:'Other sectors'}}];
+function credits(){const names=[...new Set(((D&&D.live)||[]).map(k=>LIVE_NAMES[k]||k))]; $('credits').textContent=names.length?t().creditsLabel+' '+names.join(L==='ar'?'، ':', '):'';}
+function norm(j){j.metrics=j.metrics||[];j.trend=j.trend||{};j.trend.label=j.trend.label||{ar:'',en:''};j.trend.points=j.trend.points||[];j.sectors=j.sectors||{};j.sectors.items=j.sectors.items||[];j.threats=j.threats||[];j.advisories=j.advisories||[];return j;}
+const CHANNEL_LINKS={tg:'',wa:''};   // put the real Telegram and WhatsApp links here; empty means the button is hidden
+const LEVELS=['low','guarded','high','critical'];
+let D=null, L='ar';
+try{const s=localStorage.getItem('zr-lang'); if(s==='en'||s==='ar') L=s;}catch(e){}
+const $=id=>document.getElementById(id);
+const t=()=>T[L];
+const tx=o=>o[L]||o.en;
+function el(tag,cls,text){const e=document.createElement(tag); if(cls) e.className=cls; if(text!=null) e.textContent=text; return e;}
+function num(n){return Number(n).toLocaleString('en-US');}
+function dt(iso,opts){return new Date(iso).toLocaleString(L==='ar'?'ar-PS-u-nu-latn':'en-GB',opts);}
+
+function renderStatic(){
+  const s=t();
+  document.documentElement.lang=L; document.documentElement.dir=s.dir;
+  $('lang').textContent=s.lang; $('theme').textContent=s.theme; $('tag').textContent=s.tag;
+  $('lvl-h').textContent=s.lvl; $('trend-h').textContent=s.trend; $('sec-h').textContent=s.sectors;
+  $('thr-h').textContent=s.thr; $('adv-h').textContent=s.adv; $('sub-h').textContent=s.sub; $('sub-p').textContent=s.subp;
+  $('l-email').textContent=s.email; $('l-sector').textContent=s.sector; $('l-alang').textContent=s.alang; $('submit').textContent=s.go;
+  $('tg').textContent=s.tg; $('wa').textContent=s.wa;
+  for(const k of ['tg','wa']){const a=$(k); a.hidden=!CHANNEL_LINKS[k]; if(CHANNEL_LINKS[k]) a.href=CHANNEL_LINKS[k];} $('credits').textContent=''; $('legal').textContent=s.legal;
+  $('alang').value=L;
+  const th=$('adv-head'); th.replaceChildren(); s.cols.forEach(c=>{const h=el('th',null,c); h.scope='col'; th.append(h);});
+  $('formmsg').textContent='';
+  const b=$('banner'); b.hidden=!(D&&D.sample); b.textContent=(D&&D.live&&D.live.length)?s.sampleLive+D.live.map(k=>LIVE_NAMES[k]||k).join(L==='ar'?'، ':', ')+'.':s.sample;
+}
+
+function sev(level){const p=el('span','pill sev-'+level,t().sev[level]||t().levels[level]||level); return p;}
+
+function renderData(){
+  if(!D) return; const s=t(); credits();
+  const lv=D.threat_level, idx=LEVELS.indexOf(lv);
+  const name=$('lvl-name'); name.textContent=lv?s.levels[lv]:s.nodata; name.style.color=lv?'var(--lvl-'+lv+')':'var(--ink-2)'; name.style.fontSize=lv?'':'18px';
+  const m=$('meter'); m.replaceChildren(); m.style.setProperty('--c','var(--lvl-'+lv+')');
+  LEVELS.forEach((_,i)=>{const b=el('i',i<=idx?'on':''); m.append(b);});
+  const sc=$('scale'); sc.replaceChildren(); LEVELS.forEach((k,i)=>sc.append(el('span',i===idx?'cur':'',s.levels[k])));
+  $('updated').textContent=(D.threat_basis?tx(D.threat_basis)+'\n':'')+(D.updated?s.updated+': '+dt(D.updated,{day:'numeric',month:'long',year:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'Asia/Hebron'}):'');
+
+  const M=$('metrics'); M.replaceChildren();
+  D.metrics.forEach(x=>{
+    const c=el('div','metric');
+    if(x.value==null){
+      c.append(el('div','v empty',s.nodata)); c.append(el('div','l',tx(x.label)));
+      M.append(c); return;
+    }
+    const v=el('div','v'); v.append(el('span','num',num(x.value)+(x.unit||''))); c.append(v);
+    c.append(el('div','l',tx(x.label)));
+    if(x.change!=null){
+      const sign=x.change<0?'\u2212':'';
+      const ch=el('div','chg '+(x.change>0?'up':x.change<0?'down':''));
+      ch.append(el('span','num',(x.change>0?'\u25B2 ':x.change<0?'\u25BC ':'')+sign+Math.abs(x.change).toFixed(1)+'%'));
+      ch.append(document.createTextNode(' '+s.vsweek)); c.append(ch);
+    }
+    c.append(el('div','src',s.source+': '+x.source));
+    M.append(c);
+  });
+
+  $('trend-src').textContent=tx(D.trend.label)+' · '+s.source+': '+D.trend.source;
+  drawChart();
+
+  $('sec-h').textContent=D.sectors.label?tx(D.sectors.label):s.sectors;
+  $('sec-src').textContent=D.sectors.items.length?s.source+': '+D.sectors.source:'';
+  const bars=$('bars'); bars.replaceChildren();
+  if(!D.sectors.items.length) bars.append(el('p','nodata',s.nodata));
+  const max=Math.max(...D.sectors.items.map(i=>i.value));
+  D.sectors.items.forEach(i=>{
+    const b=el('div','bar'); const top=el('div','t'); top.append(el('span',null,tx(i.label))); top.append(el('span','num',(D.sectors.unit==='%'?i.value.toFixed(1)+'%':num(i.value))));
+    const tr=el('div','track'); const f=el('div','fill'); f.style.width=(i.value/max*100)+'%'; tr.append(f); b.append(top,tr); bars.append(b);
+  });
+  const sel=$('sector'), keep=sel.value; sel.replaceChildren();
+  const all=el('option',null,s.sectorsAll); all.value='all'; sel.append(all);
+  SECTOR_OPTS.forEach(i=>{const o=el('option',null,tx(i.label)); o.value=i.id; sel.append(o);}); if(keep) sel.value=keep;
+
+  const th=$('threats'); th.replaceChildren();
+  if(!D.threats.length) th.append(el('p','nodata',s.nodata));
+  D.threats.forEach(x=>{
+    const c=el('div','card sev-'+x.severity); c.append(sev(x.severity)); c.append(el('h3',null,tx(x.title))); c.append(el('p',null,tx(x.body)));
+    const sn=el('span','src',s.seen+' '); sn.append(el('span','num',x.seen)); c.append(sn); th.append(c);
+  });
+  const ad=$('adv'); ad.replaceChildren();
+  if(!D.advisories.length){const r=el('tr'); const td=el('td','nodata',s.nodata); td.colSpan=5; r.append(td); ad.append(r);}
+  D.advisories.forEach(x=>{
+    const r=el('tr'); const d=el('td'); d.append(el('span','num',x.date));
+    const l=el('td'); l.append(sev(x.severity));
+    r.append(d,l,el('td',null,tx(x.title)),el('td',null,tx(x.audience)),el('td',null,tx(x.action))); ad.append(r);
+  });
+}
+
+function drawChart(){
+  const host=$('chart'); host.replaceChildren(); if(!D) return;
+  if(!D.trend.points.length){host.append(el('p','nodata',t().nodata)); return;}
+  const pts=D.trend.points, W=640,H=230,pl=34,pr=12,pt=14,pb=26;
+  const vals=pts.map(p=>p.value), lo=0, hi=Math.ceil(Math.max(...vals)/20)*20;
+  const X=i=>pl+(W-pl-pr)*i/(pts.length-1), Y=v=>pt+(H-pt-pb)*(1-(v-lo)/(hi-lo));
+  const NS='http://www.w3.org/2000/svg';
+  const mk=(n,a)=>{const e=document.createElementNS(NS,n); for(const k in a) e.setAttribute(k,a[k]); return e;};
+  const svg=mk('svg',{viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':tx(D.trend.label)});
+  for(let v=lo; v<=hi; v+=20){
+    svg.append(mk('line',{x1:pl,x2:W-pr,y1:Y(v),y2:Y(v),stroke:'var(--grid)','stroke-width':1}));
+    const tt=mk('text',{x:pl-6,y:Y(v)+4,'text-anchor':'end','font-size':11,fill:'var(--ink-2)','font-family':'var(--mono)'}); tt.textContent=v; svg.append(tt);
+  }
+  [0,Math.floor(pts.length/2),pts.length-1].forEach((i,k)=>{
+    const tt=mk('text',{x:X(i),y:H-6,'text-anchor':k===0?'start':k===2?'end':'middle','font-size':11,fill:'var(--ink-2)','font-family':'var(--mono)'});
+    tt.textContent=pts[i].date.length>10?pts[i].date:pts[i].date.slice(5); svg.append(tt);
+  });
+  const line=pts.map((p,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+Y(p.value).toFixed(1)).join(' ');
+  svg.append(mk('path',{d:line+` L${X(pts.length-1)} ${Y(lo)} L${X(0)} ${Y(lo)} Z`,fill:'var(--accent)','fill-opacity':.14}));
+  svg.append(mk('path',{d:line,fill:'none',stroke:'var(--accent)','stroke-width':2,'stroke-linejoin':'round','stroke-linecap':'round'}));
+  const last=pts.length-1;
+  svg.append(mk('circle',{cx:X(last),cy:Y(vals[last]),r:4.5,fill:'var(--accent)',stroke:'var(--surface)','stroke-width':2}));
+  const cross=mk('line',{y1:pt,y2:H-pb,stroke:'var(--ink-2)','stroke-width':1,'stroke-dasharray':'3 3',visibility:'hidden'});
+  const dot=mk('circle',{r:5,fill:'var(--accent)',stroke:'var(--surface)','stroke-width':2,visibility:'hidden'});
+  svg.append(cross,dot);
+  const tip=el('div','tip'); tip.hidden=true;
+  host.append(svg,tip);
+  function move(ev){
+    const r=svg.getBoundingClientRect(); const x=(ev.clientX-r.left)/r.width*W;
+    const i=Math.max(0,Math.min(last,Math.round((x-pl)/(W-pl-pr)*last)));
+    cross.setAttribute('x1',X(i)); cross.setAttribute('x2',X(i)); cross.setAttribute('visibility','visible');
+    dot.setAttribute('cx',X(i)); dot.setAttribute('cy',Y(vals[i])); dot.setAttribute('visibility','visible');
+    tip.hidden=false; tip.textContent=pts[i].date+' · '+t().idx+' '+vals[i];
+    tip.style.left=Math.max(60,Math.min(r.width-60,X(i)/W*r.width))+'px'; tip.style.top=(Y(vals[i])/H*r.height)+'px';
+  }
+  svg.addEventListener('pointermove',move);
+  svg.addEventListener('pointerdown',move);
+  svg.addEventListener('pointerleave',()=>{tip.hidden=true;cross.setAttribute('visibility','hidden');dot.setAttribute('visibility','hidden');});
+}
+
+function setLang(l){
+  L=l; try{localStorage.setItem('zr-lang',l);}catch(e){}
+  renderStatic(); renderData();
+}
+$('lang').addEventListener('click',()=>setLang(L==='ar'?'en':'ar'));
+$('theme').addEventListener('click',()=>{
+  const r=document.documentElement; const cur=r.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+  r.setAttribute('data-theme',cur==='dark'?'light':'dark');
+});
+$('alang').addEventListener('change',e=>{ if(e.target.value!==L) setLang(e.target.value); });
+$('form').addEventListener('submit',e=>{
+  e.preventDefault();
+  const em=$('email').value.trim(), m=$('formmsg');
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){ m.textContent=t().bad; $('email').focus(); return; }
+  m.textContent=t().notconn;
+});
+renderStatic();
+fetch('data.json',{cache:'no-cache'}).then(r=>{ if(!r.ok) throw 0; return r.json(); })
+  .then(j=>{ D=norm(j); renderStatic(); renderData(); })
+  .catch(()=>{ const e=$('error'); e.hidden=false; e.textContent=t().fail; });
+</script>
+</body>
+</html>
