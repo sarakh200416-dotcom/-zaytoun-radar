@@ -8,13 +8,13 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
 concurrency:
-  group: "pages"
-  cancel-in-progress: true
+  group: zaytoun-radar
+  cancel-in-progress: false
 
 jobs:
   update-and-deploy:
@@ -33,21 +33,44 @@ jobs:
         with:
           python-version: "3.11"
 
-   
-
       - name: Collect latest data
         env:
           CF_RADAR_TOKEN: ${{ secrets.CF_RADAR_TOKEN }}
           ABUSECH_AUTH_KEY: ${{ secrets.ABUSECH_AUTH_KEY }}
           SHODAN_API_KEY: ${{ secrets.SHODAN_API_KEY }}
-      
           TZ: Asia/Gaza
         run: python collector.py
+
+      - name: Save updated data to GitHub
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add data.json
+
+          if [ -f history.json ]; then
+            git add history.json
+          fi
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Update Zaytoun Radar data"
+            git push origin HEAD:main
+          else
+            echo "No data changes to commit"
+          fi
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Prepare website files
+        run: |
+          mkdir -p _site
+          cp index.html data.json _site/
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
 
       - name: Deploy website
         id: deployment
