@@ -86,8 +86,8 @@ def apply_target_share(data, share):
     value, rank, total = share
     upsert_metric(data, {
         "id": "attacks", "value": round(value, 3), "unit": "%", "change": None,
-        "label": {"ar": f"حصة فلسطين من هجمات الطبقة 7 عالميًا، حسب بلد فوترة الموقع المستهدف لدى Cloudflare، آخر 7 أيام (المرتبة {rank} من {total})",
-                  "en": f"Palestine's share of worldwide layer 7 attacks, by the billing country of the attacked site on Cloudflare, last 7 days (rank {rank} of {total})"},
+        "label": {"ar": f"نسبة الهجمات العالمية التي استهدفت مواقع مسجّلة في فلسطين على Cloudflare خلال آخر 7 أيام. المرتبة عالميًا: {rank} من {total} دولة",
+                  "en": f"Palestine's share of worldwide web attacks on Cloudflare sites, 7 days (rank {rank} of {total})"},
         "source": "Cloudflare Radar"})
 
 def cloudflare_outages():
@@ -237,7 +237,7 @@ def apply_shodan_risky(data, counts, today=None):
             "title": {"en": f"{name[0]} is exposed on {n:,} hosts in Palestine",
                       "ar": f"خدمة {name[1]} مكشوفة على {n:,} مضيفًا في فلسطين"},
             "body": {"en": why[0], "ar": why[1]},
-            "seen": today, "source": "Shodan"})
+            "source": "Shodan"})
     keep = [t for t in data.get("threats", []) if not str(t.get("id", "")).startswith("auto-shodan-")]
     data["threats"] = cards + keep
 
@@ -286,7 +286,7 @@ DEFAULT_DATA = {
         _m("creds", "حسابات مسرّبة لمؤسسات فلسطينية", "Leaked accounts of Palestinian organisations", "Hudson Rock"),
         _m("links", "روابط خبيثة وصفحات تصيّد جديدة (آخر 7 أيام)", "New malicious and phishing links (last 7 days)", "abuse.ch URLhaus"),
         _m("exposed", "مضيفون مكشوفون على الإنترنت في فلسطين (حسب Shodan)", "Internet-exposed hosts in Palestine, as indexed by Shodan", "Shodan"),
-        _m("attacks", "حصة فلسطين من هجمات الطبقة 7 عالميًا، حسب بلد فوترة الموقع المستهدف لدى Cloudflare، آخر 7 أيام", "Palestine's share of worldwide layer 7 attacks, by the billing country of the attacked site on Cloudflare, last 7 days", "Cloudflare Radar"),
+        _m("attacks", "نسبة الهجمات العالمية التي استهدفت مواقع مسجّلة في فلسطين على Cloudflare خلال آخر 7 أيام", "Palestine's share of worldwide web attacks on Cloudflare sites, 7 days", "Cloudflare Radar"),
     ],
     "trend": {"label": {"ar": "هجمات الطبقة 7 بالساعة، نسبة إلى ذروة الأسبوع (0–100)، بتوقيت UTC.", "en": "Layer 7 attacks by hour, relative to the week's peak (0–100), UTC."},
               "source": "Cloudflare Radar", "points": []},
@@ -297,6 +297,34 @@ DEFAULT_DATA = {
     "stale": [],
 }
 ORDER = {m["id"]: i for i, m in enumerate(DEFAULT_DATA["metrics"])}
+
+# ---------- Collection dates ----------
+# Every timestamp is stored in UTC (ISO 8601). index.html shows it in Palestine time (Asia/Gaza).
+# A source that fails keeps the "updated" value from its last successful run.
+METRIC_OF = {"cloudflare_target": "attacks", "abusech": "links", "shodan": "exposed"}
+
+def now_utc():
+    return datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+def mark_source(data, name, ok, ts):
+    """On success: stamp the items this source fills with the collection time. On failure: flag them stale and leave their date alone."""
+    if name in METRIC_OF:
+        items = [m for m in data["metrics"] if m["id"] == METRIC_OF[name]]
+    elif name == "cloudflare":
+        items = [data["trend"]]
+    elif name == "shodan_exposure":
+        items = [t for t in data["threats"] if str(t.get("id", "")).startswith("auto-shodan-")]
+    elif name == "cloudflare_outages":
+        items = [t for t in data["threats"] if str(t.get("id", "")).startswith("auto-outage-")]
+    else:
+        items = []
+    for it in items:
+        if ok:
+            it["updated"], it["stale"] = ts, False
+        else:
+            it["stale"] = True
+    if ok:
+        data.setdefault("sources_updated", {})[name] = ts
 
 RETIRED = {"cisa", "cloudflare_industries"}   # sources removed because their data is not Palestine-specific
 
@@ -318,6 +346,7 @@ def load_data():
     d["live"] = [k for k in d.get("live", []) if k not in RETIRED]
     d["advisories"] = [a for a in d.get("advisories", []) if not str(a.get("id", "")).startswith("auto-kev-")]
     d.setdefault("updated", None)
+    d.setdefault("sources_updated", {})
     d.setdefault("threat_level", None)
     d.setdefault("threat_basis", None)
     have = {m["id"] for m in d["metrics"]}
@@ -338,6 +367,7 @@ def main():
     load_env(os.path.join(HERE, ".env"))
     data = load_data()
     live, stale = set(data.get("live", [])), set()
+    succeeded = 0
     for name, run in (("cloudflare", lambda: apply_cloudflare(data, cloudflare_hourly(), _safe(cloudflare_origin_rank))),
                       ("cloudflare_target", lambda: apply_target_share(data, cloudflare_target_share())),
                       ("cloudflare_outages", lambda: apply_outages(data, cloudflare_outages())),
@@ -346,16 +376,21 @@ def main():
                       ("shodan_exposure", lambda: apply_shodan_risky(data, shodan_risky()))):
         try:
             run()
+            ts = now_utc()                      # collection time of this source
+            mark_source(data, name, True, ts)
+            succeeded += 1
             live.add(name)
             print(name + ": OK")
-        except Exception as e:  # keep the previous values, mark stale, carry on
+        except Exception as e:  # keep the previous values and their old dates, mark stale, carry on
+            mark_source(data, name, False, None)
             stale.add(name)
             print(name + ": FAILED, keeping previous values:", e)
     apply_manual(data)
     apply_threat_level(data)
     data["metrics"].sort(key=lambda m: ORDER.get(m["id"], 99))
     data["live"], data["stale"] = sorted(live), sorted(stale)
-    data["updated"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    if succeeded:                                   # "updated" moves only when something was really refreshed
+        data["updated"] = max(data["sources_updated"].values())
     os.makedirs(os.path.dirname(DATA), exist_ok=True)
     tmp = DATA + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
