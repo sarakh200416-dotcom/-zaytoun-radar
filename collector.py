@@ -18,7 +18,7 @@ from datetime import datetime, timedelta, timezone
 from urllib.parse import urlparse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DATA = os.path.join(HERE, "..", "public", "data.json")
+DATA = os.path.join(HERE, "data.json")
 
 def load_env(path):
     if not os.path.exists(path):   # on GitHub the keys come from environment variables instead
