@@ -33,17 +33,14 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Install dependencies
-        run: |
-          python -m pip install --upgrade pip
-          pip install -r requirements.txt
+   
 
       - name: Collect latest data
         env:
           CF_RADAR_TOKEN: ${{ secrets.CF_RADAR_TOKEN }}
           ABUSECH_AUTH_KEY: ${{ secrets.ABUSECH_AUTH_KEY }}
           SHODAN_API_KEY: ${{ secrets.SHODAN_API_KEY }}
-          HUDSONROCK_API_KEY: ${{ secrets.HUDSONROCK_API_KEY }}
+      
           TZ: Asia/Gaza
         run: python collector.py
 
