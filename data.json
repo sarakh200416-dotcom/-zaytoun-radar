@@ -1,0 +1,485 @@
+{
+ "sample": false,
+ "updated": "2026-12-14T10:43:33+00:00",
+ "threat_level": "low",
+ "metrics": [
+  {
+   "id": "stealer",
+   "value": null,
+   "change": null,
+   "label": {
+    "ar": "حواسيب مصابة ببرمجيات سرقة البيانات",
+    "en": "Computers infected with infostealers"
+   },
+   "source": "Hudson Rock"
+  },
+  {
+   "id": "creds",
+   "value": 64828,
+   "change": null,
+   "origin": "zr-hudsonrock",
+   "label": {
+    "ar": "حسابات موظفين ومستخدمين ظهرت في سجلات برمجيات سرقة البيانات، للنطاقات المدرجة فقط (159 نطاقًا)",
+    "en": "Employee and customer accounts found in infostealer logs, listed domains only (159 domains)"
+   },
+   "source": "Hudson Rock",
+   "updated": "2026-12-14T10:21:00+00:00",
+   "stale": false
+  },
+  {
+   "id": "links",
+   "value": 0,
+   "change": null,
+   "label": {
+    "ar": "روابط خبيثة وصفحات تصيّد جديدة (آخر 7 أيام)",
+    "en": "New malicious and phishing links (last 7 days)"
+   },
+   "source": "abuse.ch URLhaus",
+   "updated": "2026-12-14T10:43:31+00:00",
+   "stale": false
+  },
+  {
+   "id": "exposed",
+   "value": 164956,
+   "change": null,
+   "label": {
+    "ar": "مضيفون مكشوفون على الإنترنت في فلسطين (حسب Shodan)",
+    "en": "Internet-exposed hosts in Palestine, as indexed by Shodan"
+   },
+   "source": "Shodan",
+   "updated": "2026-12-14T10:43:31+00:00",
+   "stale": false
+  },
+  {
+   "id": "attack_trend",
+   "value": 0.836,
+   "unit": "",
+   "change": 37.3,
+   "label": {
+    "ar": "متوسط نشاط الهجمات الصادرة من الشبكات الفلسطينية، آخر 7 أيام (قيمة نسبية من Cloudflare، 1 = أعلى يوم في 30 يومًا)",
+    "en": "Average attack activity from Palestinian networks, last 7 days (Cloudflare relative value, 1 = busiest day in 30 days)"
+   },
+   "source": "Cloudflare Radar",
+   "updated": "2026-12-14T10:43:21+00:00",
+   "stale": false
+  },
+  {
+   "id": "attacks",
+   "value": 0.016,
+   "unit": "%",
+   "change": null,
+   "label": {
+    "ar": "نسبة الهجمات العالمية التي استهدفت مواقع مسجّلة في فلسطين على Cloudflare خلال آخر 7 أيام. المرتبة عالميًا: 84 من 200 دولة",
+    "en": "Palestine's share of worldwide web attacks on Cloudflare sites, 7 days (rank 84 of 200)"
+   },
+   "source": "Cloudflare Radar",
+   "updated": "2026-12-14T10:43:28+00:00",
+   "stale": false
+  }
+ ],
+ "trend": {
+  "label": {
+   "ar": "قيم يومية نسبية من Cloudflare (1 = أكثر الأيام نشاطًا في الفترة). هي ليست أعداد هجمات. الأيام بتوقيت UTC. تخص الهجمات الصادرة من الشبكات الفلسطينية، لا الهجمات على مواقع فلسطينية. ترتيب فلسطين كمصدر للهجمات: 97 من 200 دولة.",
+   "en": "Daily values from Cloudflare, relative to the busiest day in the period (1 = busiest). They are not attack counts. Days are UTC. This is traffic leaving Palestinian networks, not attacks on Palestinian sites. Palestine ranks 97 of 200 countries as a source of attacks."
+  },
+  "source": "Cloudflare Radar",
+  "normalization": "MIN0_MAX",
+  "points": [
+   {
+    "date": "2026-11-14",
+    "value": 0.57859
+   },
+   {
+    "date": "2026-11-15",
+    "value": 0.638303
+   },
+   {
+    "date": "2026-11-16",
+    "value": 0.555572
+   },
+   {
+    "date": "2026-11-17",
+    "value": 0.671916
+   },
+   {
+    "date": "2026-11-18",
+    "value": 0.731629
+   },
+   {
+    "date": "2026-11-19",
+    "value": 0.792497
+   },
+   {
+    "date": "2026-11-20",
+    "value": 0.622412
+   },
+   {
+    "date": "2026-11-21",
+    "value": 0.823317
+   },
+   {
+    "date": "2026-11-22",
+    "value": 0.737985
+   },
+   {
+    "date": "2026-11-23",
+    "value": 0.695319
+   },
+   {
+    "date": "2026-11-24",
+    "value": 0.763508
+   },
+   {
+    "date": "2026-11-25",
+    "value": 0.809641
+   },
+   {
+    "date": "2026-11-26",
+    "value": 0.988491
+   },
+   {
+    "date": "2026-11-27",
+    "value": 1.0
+   },
+   {
+    "date": "2026-11-28",
+    "value": 0.969566
+   },
+   {
+    "date": "2026-11-29",
+    "value": 0.833526
+   },
+   {
+    "date": "2026-11-30",
+    "value": 0.894635
+   },
+   {
+    "date": "2026-12-01",
+    "value": 0.443851
+   },
+   {
+    "date": "2026-12-02",
+    "value": 0.576038
+   },
+   {
+    "date": "2026-12-03",
+    "value": 0.547193
+   },
+   {
+    "date": "2026-12-04",
+    "value": 0.612347
+   },
+   {
+    "date": "2026-12-05",
+    "value": 0.590051
+   },
+   {
+    "date": "2026-12-06",
+    "value": 0.5966
+   },
+   {
+    "date": "2026-12-07",
+    "value": 0.69556
+   },
+   {
+    "date": "2026-12-08",
+    "value": 0.937205
+   },
+   {
+    "date": "2026-12-09",
+    "value": 0.838968
+   },
+   {
+    "date": "2026-12-10",
+    "value": 0.92141
+   },
+   {
+    "date": "2026-12-11",
+    "value": 0.843446
+   },
+   {
+    "date": "2026-12-12",
+    "value": 0.785804
+   },
+   {
+    "date": "2026-12-13",
+    "value": 0.828759
+   }
+  ],
+  "updated": "2026-12-14T10:43:21+00:00",
+  "stale": false
+ },
+ "sectors": {
+  "source": "Hudson Rock",
+  "origin": "zr-hudsonrock",
+  "items": [
+   {
+    "label": {
+     "ar": "التعليم",
+     "en": "Education"
+    },
+    "value": 44787
+   },
+   {
+    "label": {
+     "ar": "الحكومة",
+     "en": "Government"
+    },
+    "value": 19256
+   },
+   {
+    "label": {
+     "ar": "البنوك والدفع الإلكتروني",
+     "en": "Banks and e-payment"
+    },
+    "value": 785
+   }
+  ],
+  "label": {
+   "ar": "حسابات الموظفين والمستخدمين المسرّبة حسب القطاع",
+   "en": "Employee and customer accounts found in infostealer logs, by sector"
+  },
+  "note": {
+   "ar": "الأرقام تخص 159 نطاقًا مدرجًا فقط، وليست كل المؤسسات الفلسطينية.",
+   "en": "Counts cover only the 159 listed domains, not every Palestinian organisation."
+  },
+  "updated": "2026-12-14T10:21:00+00:00",
+  "stale": false
+ },
+ "threats": [
+  {
+   "id": "auto-shodan-23",
+   "severity": "info",
+   "title": {
+    "en": "Telnet is exposed on 351 hosts in Palestine, according to Shodan",
+    "ar": "خدمة Telnet مكشوفة في فلسطين، العدد: 351 حسب Shodan"
+   },
+   "body": {
+    "en": "Telnet sends passwords as plain text and is a common botnet target. Exposed does not mean compromised.",
+    "ar": "تلنت يرسل كلمات المرور كنص مكشوف وهو هدف شائع للشبكات الخبيثة. المكشوف لا يعني المخترق."
+   },
+   "source": "Shodan",
+   "updated": "2026-12-14T10:43:33+00:00",
+   "stale": false
+  },
+  {
+   "id": "auto-shodan-3389",
+   "severity": "info",
+   "title": {
+    "en": "Remote Desktop (RDP) is exposed on 248 hosts in Palestine, according to Shodan",
+    "ar": "خدمة RDP مكشوفة في فلسطين، العدد: 248 حسب Shodan"
+   },
+   "body": {
+    "en": "Exposed RDP is a common way in for ransomware. Exposed does not mean compromised.",
+    "ar": "خدمة RDP المكشوفة بوابة دخول شائعة لهجمات الفدية. المكشوف لا يعني المخترق."
+   },
+   "source": "Shodan",
+   "updated": "2026-12-14T10:43:33+00:00",
+   "stale": false
+  },
+  {
+   "id": "auto-shodan-445",
+   "severity": "info",
+   "title": {
+    "en": "SMB file sharing is exposed on 353 hosts in Palestine, according to Shodan",
+    "ar": "خدمة SMB مكشوفة في فلسطين، العدد: 353 حسب Shodan"
+   },
+   "body": {
+    "en": "SMB should not face the internet. It has been used by wormable exploits. Exposed does not mean compromised.",
+    "ar": "لا يجب أن تكون خدمة SMB مكشوفة على الإنترنت، وقد استُغلت في ثغرات ذات انتشار ذاتي. المكشوف لا يعني المخترق."
+   },
+   "source": "Shodan",
+   "updated": "2026-12-14T10:43:33+00:00",
+   "stale": false
+  },
+  {
+   "id": "auto-shodan-21",
+   "severity": "info",
+   "title": {
+    "en": "FTP is exposed on 768 hosts in Palestine, according to Shodan",
+    "ar": "خدمة FTP مكشوفة في فلسطين، العدد: 768 حسب Shodan"
+   },
+   "body": {
+    "en": "FTP sends logins unencrypted. Exposed does not mean compromised.",
+    "ar": "بروتوكول FTP يرسل بيانات الدخول دون تشفير. المكشوف لا يعني المخترق."
+   },
+   "source": "Shodan",
+   "updated": "2026-12-14T10:43:33+00:00",
+   "stale": false
+  }
+ ],
+ "advisories": [],
+ "live": [
+  "abusech",
+  "cloudflare",
+  "cloudflare_outages",
+  "cloudflare_target",
+  "hudsonrock",
+  "shodan",
+  "shodan_exposure"
+ ],
+ "stale": [],
+ "threat_basis": null,
+ "sources_updated": {
+  "cloudflare": "2026-12-14T10:43:21+00:00",
+  "cloudflare_target": "2026-12-14T10:43:28+00:00",
+  "cloudflare_outages": "2026-12-14T10:43:28+00:00",
+  "abusech": "2026-12-14T10:43:31+00:00",
+  "shodan": "2026-12-14T10:43:31+00:00",
+  "shodan_exposure": "2026-12-14T10:43:33+00:00",
+  "hudsonrock": "2026-12-14T10:21:00+00:00"
+ },
+ "signals": {
+  "cloudflare": {
+   "share": 0.016141,
+   "baseline": [
+    0.013842,
+    0.017869,
+    0.016551,
+    0.015911
+   ]
+  },
+  "urlhaus": {
+   "hosts": 0
+  },
+  "shodan": {
+   "total": 1720
+  }
+ },
+ "assessment": {
+  "version": 1,
+  "assessed_at": "2026-12-14T10:43:33+00:00",
+  "status": "ok",
+  "score": 0,
+  "level": "low",
+  "weighted_score": 0,
+  "coverage": 70,
+  "min_coverage": 60,
+  "confidence": "limited",
+  "incidents": 0,
+  "floor": null,
+  "indicators": [
+   {
+    "id": "urlhaus",
+    "weight": 40,
+    "bands": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      25
+     ],
+     [
+      3,
+      50
+     ],
+     [
+      9,
+      75
+     ],
+     [
+      null,
+      100
+     ]
+    ],
+    "included": true,
+    "updated": "2026-12-14T10:43:31+00:00",
+    "value": 0,
+    "points": 0
+   },
+   {
+    "id": "cloudflare",
+    "weight": 30,
+    "bands": [
+     [
+      1.25,
+      0
+     ],
+     [
+      1.5,
+      25
+     ],
+     [
+      2,
+      50
+     ],
+     [
+      3,
+      75
+     ],
+     [
+      null,
+      100
+     ]
+    ],
+    "included": true,
+    "updated": "2026-12-14T10:43:28+00:00",
+    "value": 0.994,
+    "points": 0,
+    "current": 0.016141,
+    "usual": 0.016231000000000002
+   },
+   {
+    "id": "hudsonrock",
+    "weight": 20,
+    "bands": [
+     [
+      0.5,
+      0
+     ],
+     [
+      1,
+      25
+     ],
+     [
+      2.5,
+      50
+     ],
+     [
+      5,
+      75
+     ],
+     [
+      null,
+      100
+     ]
+    ],
+    "included": false,
+    "updated": "2026-12-14T10:21:00+00:00",
+    "reason": "no_baseline"
+   },
+   {
+    "id": "shodan",
+    "weight": 10,
+    "bands": [
+     [
+      5,
+      0
+     ],
+     [
+      10,
+      25
+     ],
+     [
+      20,
+      50
+     ],
+     [
+      35,
+      75
+     ],
+     [
+      null,
+      100
+     ]
+    ],
+    "included": false,
+    "updated": "2026-12-14T10:43:33+00:00",
+    "reason": "no_baseline"
+   }
+  ]
+ },
+ "threat_source": "auto"
+}
