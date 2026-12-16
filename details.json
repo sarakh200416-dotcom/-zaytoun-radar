@@ -1,0 +1,3267 @@
+{
+ "shodan": {
+  "total": 167671,
+  "domain": [
+   {
+    "name": "gemzo.net",
+    "count": 17855,
+    "sector": null
+   },
+   {
+    "name": "mada.ps",
+    "count": 8584,
+    "sector": null
+   },
+   {
+    "name": "paltel.net",
+    "count": 2476,
+    "sector": null
+   },
+   {
+    "name": "zone.ps",
+    "count": 1199,
+    "sector": null
+   },
+   {
+    "name": "astra.ps",
+    "count": 687,
+    "sector": null
+   },
+   {
+    "name": "furrera.ps",
+    "count": 609,
+    "sector": null
+   },
+   {
+    "name": "i-net.ps",
+    "count": 590,
+    "sector": null
+   },
+   {
+    "name": "coolnet.ps",
+    "count": 281,
+    "sector": null
+   },
+   {
+    "name": "fbcdn.net",
+    "count": 276,
+    "sector": null
+   },
+   {
+    "name": "spbkassa.info",
+    "count": 244,
+    "sector": null
+   },
+   {
+    "name": "akamai.net",
+    "count": 176,
+    "sector": null
+   },
+   {
+    "name": "hadara.ps",
+    "count": 173,
+    "sector": null
+   },
+   {
+    "name": "pna.ps",
+    "count": 72,
+    "sector": null
+   },
+   {
+    "name": "googleusercontent.com",
+    "count": 68,
+    "sector": null
+   },
+   {
+    "name": "xn--ngstr-lra8j.com",
+    "count": 68,
+    "sector": null
+   },
+   {
+    "name": "ytimg.com",
+    "count": 68,
+    "sector": null
+   },
+   {
+    "name": "rawabi.ps",
+    "count": 42,
+    "sector": null
+   },
+   {
+    "name": "aaup.edu",
+    "count": 41,
+    "sector": "education"
+   },
+   {
+    "name": "najah.edu",
+    "count": 37,
+    "sector": "education"
+   },
+   {
+    "name": "whatsapp.net",
+    "count": 32,
+    "sector": null
+   },
+   {
+    "name": "asaltech.com",
+    "count": 31,
+    "sector": null
+   },
+   {
+    "name": "cdn77.com",
+    "count": 30,
+    "sector": null
+   },
+   {
+    "name": "comptoir.fr",
+    "count": 30,
+    "sector": null
+   },
+   {
+    "name": "ctnsnet.com",
+    "count": 30,
+    "sector": null
+   },
+   {
+    "name": "drakecasino.eu",
+    "count": 30,
+    "sector": null
+   },
+   {
+    "name": "gossipslots.eu",
+    "count": 30,
+    "sector": null
+   },
+   {
+    "name": "lingeriestyling.com",
+    "count": 30,
+    "sector": null
+   },
+   {
+    "name": "ometria.com",
+    "count": 30,
+    "sector": null
+   },
+   {
+    "name": "pastest.com",
+    "count": 30,
+    "sector": null
+   },
+   {
+    "name": "universidadedoingles.com.br",
+    "count": 29,
+    "sector": null
+   },
+   {
+    "name": "coolzone.ps",
+    "count": 28,
+    "sector": null
+   },
+   {
+    "name": "jawwal.ps",
+    "count": 27,
+    "sector": null
+   },
+   {
+    "name": "pma.ps",
+    "count": 26,
+    "sector": null
+   },
+   {
+    "name": "bis-pal.com",
+    "count": 25,
+    "sector": null
+   },
+   {
+    "name": "massar.com",
+    "count": 25,
+    "sector": null
+   },
+   {
+    "name": "red-radius.com",
+    "count": 25,
+    "sector": null
+   },
+   {
+    "name": "alquds.edu",
+    "count": 24,
+    "sector": null
+   },
+   {
+    "name": "bnet.ps",
+    "count": 24,
+    "sector": null
+   },
+   {
+    "name": "email.gov.ps",
+    "count": 24,
+    "sector": "government"
+   },
+   {
+    "name": "hdvision.agency",
+    "count": 24,
+    "sector": null
+   },
+   {
+    "name": "hdvision.ps",
+    "count": 24,
+    "sector": null
+   },
+   {
+    "name": "islamicbank.ps",
+    "count": 24,
+    "sector": null
+   },
+   {
+    "name": "cmwu.ps",
+    "count": 22,
+    "sector": null
+   },
+   {
+    "name": "jwu.org",
+    "count": 22,
+    "sector": null
+   },
+   {
+    "name": "pic-pal.ps",
+    "count": 22,
+    "sector": null
+   },
+   {
+    "name": "basma.ps",
+    "count": 21,
+    "sector": null
+   },
+   {
+    "name": "jalatech.ps",
+    "count": 21,
+    "sector": null
+   },
+   {
+    "name": "pttc.org.ps",
+    "count": 21,
+    "sector": null
+   },
+   {
+    "name": "auroratech.ps",
+    "count": 20,
+    "sector": null
+   },
+   {
+    "name": "itgsoftware.com",
+    "count": 20,
+    "sector": null
+   },
+   {
+    "name": "pttc.com.ps",
+    "count": 20,
+    "sector": null
+   },
+   {
+    "name": "qcenter.ps",
+    "count": 20,
+    "sector": null
+   },
+   {
+    "name": "alpha.ps",
+    "count": 19,
+    "sector": null
+   },
+   {
+    "name": "basharmasri.ps",
+    "count": 19,
+    "sector": null
+   },
+   {
+    "name": "harvestexport.ps",
+    "count": 19,
+    "sector": null
+   },
+   {
+    "name": "magc.ps",
+    "count": 19,
+    "sector": null
+   },
+   {
+    "name": "bethlehem.edu",
+    "count": 18,
+    "sector": null
+   },
+   {
+    "name": "ilike.ps",
+    "count": 18,
+    "sector": null
+   },
+   {
+    "name": "palgaz.ps",
+    "count": 18,
+    "sector": null
+   },
+   {
+    "name": "tamimico.ps",
+    "count": 18,
+    "sector": null
+   },
+   {
+    "name": "goit.ps",
+    "count": 17,
+    "sector": null
+   },
+   {
+    "name": "sahem-inv.com",
+    "count": 17,
+    "sector": null
+   },
+   {
+    "name": "012.net.il",
+    "count": 16,
+    "sector": null
+   },
+   {
+    "name": "3cx.uk",
+    "count": 16,
+    "sector": null
+   },
+   {
+    "name": "bhcg.ps",
+    "count": 16,
+    "sector": null
+   },
+   {
+    "name": "brandsline.ps",
+    "count": 16,
+    "sector": null
+   },
+   {
+    "name": "capital.ps",
+    "count": 16,
+    "sector": null
+   },
+   {
+    "name": "mazaj.ps",
+    "count": 16,
+    "sector": null
+   },
+   {
+    "name": "bit.ps",
+    "count": 15,
+    "sector": null
+   },
+   {
+    "name": "bitacademy.ps",
+    "count": 15,
+    "sector": null
+   },
+   {
+    "name": "i-jaffa.net",
+    "count": 15,
+    "sector": null
+   },
+   {
+    "name": "lana.ps",
+    "count": 15,
+    "sector": null
+   },
+   {
+    "name": "mcenter.info",
+    "count": 15,
+    "sector": null
+   },
+   {
+    "name": "paltel.ps",
+    "count": 15,
+    "sector": null
+   },
+   {
+    "name": "pits-track.com",
+    "count": 15,
+    "sector": null
+   },
+   {
+    "name": "siraj.ps",
+    "count": 15,
+    "sector": null
+   },
+   {
+    "name": "basharmasri.com",
+    "count": 14,
+    "sector": null
+   },
+   {
+    "name": "biscloud.ps",
+    "count": 14,
+    "sector": null
+   },
+   {
+    "name": "extreme.ps",
+    "count": 14,
+    "sector": null
+   },
+   {
+    "name": "float-zone.com",
+    "count": 14,
+    "sector": null
+   },
+   {
+    "name": "injazatcloud.ps",
+    "count": 14,
+    "sector": null
+   },
+   {
+    "name": "mashreqins.com",
+    "count": 14,
+    "sector": null
+   },
+   {
+    "name": "sets.ps",
+    "count": 14,
+    "sector": null
+   },
+   {
+    "name": "infinitetiers.com",
+    "count": 13,
+    "sector": null
+   },
+   {
+    "name": "jet.net.il",
+    "count": 13,
+    "sector": null
+   },
+   {
+    "name": "madarportal.com",
+    "count": 13,
+    "sector": null
+   },
+   {
+    "name": "paypo.ps",
+    "count": 13,
+    "sector": null
+   },
+   {
+    "name": "agency.ps",
+    "count": 12,
+    "sector": null
+   },
+   {
+    "name": "birzeit.edu",
+    "count": 12,
+    "sector": "education"
+   },
+   {
+    "name": "black.ps",
+    "count": 12,
+    "sector": null
+   },
+   {
+    "name": "casanova-nazareth.com",
+    "count": 12,
+    "sector": null
+   },
+   {
+    "name": "gazaishere.com",
+    "count": 12,
+    "sector": null
+   },
+   {
+    "name": "halagpt.ps",
+    "count": 12,
+    "sector": null
+   },
+   {
+    "name": "ish.ps",
+    "count": 12,
+    "sector": null
+   },
+   {
+    "name": "lastingbeasts.net",
+    "count": 12,
+    "sector": null
+   },
+   {
+    "name": "mne.gov.ps",
+    "count": 12,
+    "sector": "government"
+   },
+   {
+    "name": "saacb.ps",
+    "count": 12,
+    "sector": null
+   },
+   {
+    "name": "safabank.ps",
+    "count": 12,
+    "sector": null
+   },
+   {
+    "name": "unitedco.ps",
+    "count": 12,
+    "sector": null
+   },
+   {
+    "name": "bisan.com",
+    "count": 11,
+    "sector": null
+   },
+   {
+    "name": "iah.ps",
+    "count": 11,
+    "sector": null
+   },
+   {
+    "name": "intertech-pal.com",
+    "count": 11,
+    "sector": null
+   },
+   {
+    "name": "mepharma.ps",
+    "count": 11,
+    "sector": null
+   },
+   {
+    "name": "muc.edu.ps",
+    "count": 11,
+    "sector": "education"
+   },
+   {
+    "name": "padico.com",
+    "count": 11,
+    "sector": null
+   },
+   {
+    "name": "palmap.org",
+    "count": 11,
+    "sector": null
+   },
+   {
+    "name": "pcma.ps",
+    "count": 11,
+    "sector": null
+   },
+   {
+    "name": "pepsi.ps",
+    "count": 11,
+    "sector": null
+   },
+   {
+    "name": "pibc.ps",
+    "count": 11,
+    "sector": null
+   },
+   {
+    "name": "plesk.page",
+    "count": 11,
+    "sector": null
+   },
+   {
+    "name": "alami.net",
+    "count": 10,
+    "sector": null
+   },
+   {
+    "name": "cloudeng.ps",
+    "count": 10,
+    "sector": null
+   },
+   {
+    "name": "famvision.ps",
+    "count": 10,
+    "sector": null
+   },
+   {
+    "name": "farouk.ps",
+    "count": 10,
+    "sector": null
+   },
+   {
+    "name": "herbawi.com",
+    "count": 10,
+    "sector": null
+   },
+   {
+    "name": "intermed-pal.com",
+    "count": 10,
+    "sector": null
+   },
+   {
+    "name": "majul.com.br",
+    "count": 10,
+    "sector": null
+   },
+   {
+    "name": "mooncadeau.ps",
+    "count": 10,
+    "sector": null
+   },
+   {
+    "name": "motahidaex.ps",
+    "count": 10,
+    "sector": null
+   },
+   {
+    "name": "palclean.ps",
+    "count": 10,
+    "sector": null
+   },
+   {
+    "name": "qatra.ps",
+    "count": 10,
+    "sector": null
+   },
+   {
+    "name": "alamal.ps",
+    "count": 9,
+    "sector": null
+   },
+   {
+    "name": "alqudsliftsco.com",
+    "count": 9,
+    "sector": null
+   },
+   {
+    "name": "anabtawigroup.com",
+    "count": 9,
+    "sector": null
+   },
+   {
+    "name": "cambio.ps",
+    "count": 9,
+    "sector": null
+   },
+   {
+    "name": "cgc-elevators.com",
+    "count": 9,
+    "sector": null
+   },
+   {
+    "name": "dwrc.org",
+    "count": 9,
+    "sector": null
+   },
+   {
+    "name": "ealb.ps",
+    "count": 9,
+    "sector": null
+   },
+   {
+    "name": "herbawi.ps",
+    "count": 9,
+    "sector": null
+   },
+   {
+    "name": "hospigas.com",
+    "count": 9,
+    "sector": null
+   },
+   {
+    "name": "jafargroup.com",
+    "count": 9,
+    "sector": null
+   },
+   {
+    "name": "karmisoft.net",
+    "count": 9,
+    "sector": null
+   },
+   {
+    "name": "lanaline.com",
+    "count": 9,
+    "sector": null
+   },
+   {
+    "name": "pharmacare-ltd.com",
+    "count": 9,
+    "sector": null
+   },
+   {
+    "name": "samaph.com",
+    "count": 9,
+    "sector": null
+   },
+   {
+    "name": "sandoukamedical.net",
+    "count": 9,
+    "sector": null
+   },
+   {
+    "name": "synology.me",
+    "count": 9,
+    "sector": null
+   },
+   {
+    "name": "tplinkwifi.net",
+    "count": 9,
+    "sector": null
+   },
+   {
+    "name": "zaytona.net",
+    "count": 9,
+    "sector": null
+   },
+   {
+    "name": "zetafood.com.ps",
+    "count": 9,
+    "sector": null
+   },
+   {
+    "name": "afafmall.ps",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "aib.ps",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "al-ayyam.ps",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "alardproducts.eu",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "almasri.dev",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "banaya.co",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "beautysoul.ps",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "bmwtradein.com",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "bop.ps",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "bpc.ps",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "etasolutions.ps",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "halaltechnology.com",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "herbawihome.com",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "in-box.ps",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "jesthub.org",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "lord.ps",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "malafatee.com",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "mawared.ps",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "neccgaza.org",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "neeva.ps",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "nesccgaza.org",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "nhm.ps",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "orphans.ps",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "palnet.com",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "pfs-nablus.ps",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "ppu.edu",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "promec.ps",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "pyu-pal.org",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "rbcorporation.com",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "reef.ps",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "shepherdplaza.com",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "talithakumi.ps",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "toasty.ps",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "wassel.ps",
+    "count": 8,
+    "sector": null
+   },
+   {
+    "name": "016.net.il",
+    "count": 7,
+    "sector": null
+   },
+   {
+    "name": "46.in-addr.arpa",
+    "count": 7,
+    "sector": null
+   },
+   {
+    "name": "alrahma.ps",
+    "count": 7,
+    "sector": null
+   },
+   {
+    "name": "alummah.ps",
+    "count": 7,
+    "sector": null
+   },
+   {
+    "name": "aoc-iss.org",
+    "count": 7,
+    "sector": null
+   },
+   {
+    "name": "arabdevsoc.org",
+    "count": 7,
+    "sector": null
+   },
+   {
+    "name": "bbs-s.com",
+    "count": 7,
+    "sector": null
+   },
+   {
+    "name": "bisan.org",
+    "count": 7,
+    "sector": null
+   },
+   {
+    "name": "bravo.ps",
+    "count": 7,
+    "sector": null
+   },
+   {
+    "name": "bundeals.ps",
+    "count": 7,
+    "sector": null
+   },
+   {
+    "name": "cgc-pal.ps",
+    "count": 7,
+    "sector": null
+   },
+   {
+    "name": "class-solution.com",
+    "count": 7,
+    "sector": null
+   },
+   {
+    "name": "cprapid.com",
+    "count": 7,
+    "sector": null
+   },
+   {
+    "name": "crown-tours.com",
+    "count": 7,
+    "sector": null
+   },
+   {
+    "name": "dartifl.org",
+    "count": 7,
+    "sector": null
+   },
+   {
+    "name": "firstoption.ps",
+    "count": 7,
+    "sector": null
+   },
+   {
+    "name": "goexport.ps",
+    "count": 7,
+    "sector": null
+   },
+   {
+    "name": "hemayafna.co.il",
+    "count": 7,
+    "sector": null
+   },
+   {
+    "name": "himam.ps",
+    "count": 7,
+    "sector": null
+   },
+   {
+    "name": "himamacademy.ps",
+    "count": 7,
+    "sector": null
+   },
+   {
+    "name": "hsrsp.ps",
+    "count": 7,
+    "sector": null
+   },
+   {
+    "name": "icud-molg.ps",
+    "count": 7,
+    "sector": null
+   },
+   {
+    "name": "iscofurniture.com",
+    "count": 7,
+    "sector": null
+   },
+   {
+    "name": "mahahabash.com",
+    "count": 7,
+    "sector": null
+   },
+   {
+    "name": "marseel.co",
+    "count": 7,
+    "sector": null
+   },
+   {
+    "name": "masarat.ps",
+    "count": 7,
+    "sector": null
+   }
+  ],
+  "port": [
+   {
+    "name": "7547",
+    "count": 28968
+   },
+   {
+    "name": "123",
+    "count": 16522
+   },
+   {
+    "name": "443",
+    "count": 16255
+   },
+   {
+    "name": "80",
+    "count": 15681
+   },
+   {
+    "name": "161",
+    "count": 14507
+   },
+   {
+    "name": "22",
+    "count": 8135
+   },
+   {
+    "name": "2000",
+    "count": 4020
+   },
+   {
+    "name": "8080",
+    "count": 4011
+   },
+   {
+    "name": "554",
+    "count": 3892
+   },
+   {
+    "name": "53",
+    "count": 3769
+   },
+   {
+    "name": "541",
+    "count": 3181
+   },
+   {
+    "name": "30005",
+    "count": 3024
+   },
+   {
+    "name": "8999",
+    "count": 2374
+   },
+   {
+    "name": "8291",
+    "count": 2299
+   },
+   {
+    "name": "179",
+    "count": 1838
+   },
+   {
+    "name": "1701",
+    "count": 1525
+   },
+   {
+    "name": "8728",
+    "count": 1262
+   },
+   {
+    "name": "4500",
+    "count": 1233
+   },
+   {
+    "name": "500",
+    "count": 1194
+   },
+   {
+    "name": "8089",
+    "count": 1044
+   },
+   {
+    "name": "1024",
+    "count": 1042
+   },
+   {
+    "name": "1723",
+    "count": 931
+   },
+   {
+    "name": "10443",
+    "count": 869
+   },
+   {
+    "name": "21",
+    "count": 791
+   },
+   {
+    "name": "8082",
+    "count": 772
+   },
+   {
+    "name": "8443",
+    "count": 705
+   },
+   {
+    "name": "81",
+    "count": 536
+   },
+   {
+    "name": "3702",
+    "count": 536
+   },
+   {
+    "name": "82",
+    "count": 519
+   },
+   {
+    "name": "8081",
+    "count": 489
+   }
+  ],
+  "org": [
+   {
+    "name": "Palestine Telecommunications Company (PALTEL)",
+    "count": 80607
+   },
+   {
+    "name": "Gemzo information technology Private Joint-Stock company",
+    "count": 15285
+   },
+   {
+    "name": "GlobalCom Telecommunications PLC",
+    "count": 7018
+   },
+   {
+    "name": "Coolnet New Communication Provider",
+    "count": 5704
+   },
+   {
+    "name": "BNET-NETWORK",
+    "count": 5679
+   },
+   {
+    "name": "Mada Al-Arab General Services Company",
+    "count": 4502
+   },
+   {
+    "name": "Hadara BSA 2013 3/4",
+    "count": 3956
+   },
+   {
+    "name": "BSA Block",
+    "count": 3373
+   },
+   {
+    "name": "PALTEL",
+    "count": 3096
+   },
+   {
+    "name": "Internet Rimon",
+    "count": 2266
+   },
+   {
+    "name": "Hadara-HS1",
+    "count": 1828
+   },
+   {
+    "name": "Hamada Net Information Technology Services LLC",
+    "count": 1600
+   },
+   {
+    "name": "Zone Technologies",
+    "count": 1593
+   },
+   {
+    "name": "zaytona AL Zaytona Company For Communication Ltd.",
+    "count": 1577
+   },
+   {
+    "name": "inetsolutionsps iNET Solutions for computer Co.",
+    "count": 1388
+   },
+   {
+    "name": "Mada-Network- BSA - s1",
+    "count": 1344
+   },
+   {
+    "name": "Together Communication LTD",
+    "count": 1243
+   },
+   {
+    "name": "Hadara Technologies Private Shareholding Company",
+    "count": 1131
+   },
+   {
+    "name": "Andrey Voskresenskiy",
+    "count": 1014
+   },
+   {
+    "name": "Mada-Network- BSA - Range3",
+    "count": 837
+   },
+   {
+    "name": "VTELJO VTEL HOLDINGS LIMITED/JORDAN CO.",
+    "count": 834
+   },
+   {
+    "name": "Hadara BSA 2013 expansion 2/4",
+    "count": 779
+   },
+   {
+    "name": "BCI Telecommunication & Advanced Technology Company",
+    "count": 741
+   },
+   {
+    "name": "RA_AV_FLEX_POOL2",
+    "count": 708
+   },
+   {
+    "name": "Segment-Icarus",
+    "count": 703
+   },
+   {
+    "name": "Mada-Network- BSA - s4",
+    "count": 692
+   },
+   {
+    "name": "Palestine Polytechnic University (PPU)",
+    "count": 608
+   },
+   {
+    "name": "EVEO S.A.",
+    "count": 602
+   },
+   {
+    "name": "Hadara Gaza BSA 2nd subnet",
+    "count": 599
+   },
+   {
+    "name": "ZONE Technologies Ltd",
+    "count": 575
+   }
+  ],
+  "city": [
+   {
+    "name": "Nablus",
+    "count": 99398
+   },
+   {
+    "name": "Ramallah",
+    "count": 30666
+   },
+   {
+    "name": "Hebron",
+    "count": 11030
+   },
+   {
+    "name": "Gaza",
+    "count": 5905
+   },
+   {
+    "name": "Janīn",
+    "count": 5120
+   },
+   {
+    "name": "Al Jiftlik",
+    "count": 2480
+   },
+   {
+    "name": "Khān Yūnis",
+    "count": 2355
+   },
+   {
+    "name": "Ma‘ale Adummim",
+    "count": 1653
+   },
+   {
+    "name": "Kafr ad Dīk",
+    "count": 1172
+   },
+   {
+    "name": "Būrīn",
+    "count": 1103
+   },
+   {
+    "name": "Surdā",
+    "count": 717
+   },
+   {
+    "name": "Al Bīrah",
+    "count": 714
+   },
+   {
+    "name": "An Nabī Şāliḩ",
+    "count": 353
+   },
+   {
+    "name": "As Sāwiyah",
+    "count": 304
+   },
+   {
+    "name": "Salfīt",
+    "count": 294
+   },
+   {
+    "name": "Rafaḩ",
+    "count": 286
+   },
+   {
+    "name": "Ganei Modi'in",
+    "count": 265
+   },
+   {
+    "name": "‘Ajjūl",
+    "count": 255
+   },
+   {
+    "name": "Ţūlkarm",
+    "count": 249
+   },
+   {
+    "name": "Al Karmil",
+    "count": 211
+   },
+   {
+    "name": "Kafr ‘Ayn",
+    "count": 205
+   },
+   {
+    "name": "Jabālyā",
+    "count": 174
+   },
+   {
+    "name": "Kafr Mālik",
+    "count": 169
+   },
+   {
+    "name": "Az Zaytūnīyah",
+    "count": 168
+   },
+   {
+    "name": "An Nabī Mūsá",
+    "count": 161
+   },
+   {
+    "name": "Bayt Jālā",
+    "count": 146
+   },
+   {
+    "name": "Bethlehem",
+    "count": 123
+   },
+   {
+    "name": "Qalqīlyah",
+    "count": 118
+   },
+   {
+    "name": "Abū Dīs",
+    "count": 115
+   },
+   {
+    "name": "Dayr al Balaḩ",
+    "count": 104
+   }
+  ],
+  "product": [
+   {
+    "name": "TR-069 Connection Request Server",
+    "count": 19774
+   },
+   {
+    "name": "ntpd",
+    "count": 16522
+   },
+   {
+    "name": "lighttpd",
+    "count": 16246
+   },
+   {
+    "name": "ciscoSystems",
+    "count": 4846
+   },
+   {
+    "name": "MikroTik",
+    "count": 3960
+   },
+   {
+    "name": "MikroTik bandwidth-test server",
+    "count": 3718
+   },
+   {
+    "name": "nginx",
+    "count": 2671
+   },
+   {
+    "name": "Microsoft IIS httpd",
+    "count": 2295
+   },
+   {
+    "name": "Hikvision IP Camera",
+    "count": 2088
+   },
+   {
+    "name": "Apache httpd",
+    "count": 1900
+   },
+   {
+    "name": "Fortinet FortiGate",
+    "count": 1828
+   },
+   {
+    "name": "MikroTik Winbox",
+    "count": 1719
+   },
+   {
+    "name": "Huawei Home Gateway TR-069",
+    "count": 1311
+   },
+   {
+    "name": "OpenSSH",
+    "count": 1115
+   },
+   {
+    "name": "PPTP",
+    "count": 920
+   },
+   {
+    "name": "MikroTik RouterOS",
+    "count": 861
+   },
+   {
+    "name": "dnsmasq",
+    "count": 808
+   },
+   {
+    "name": "gSOAP soap",
+    "count": 772
+   },
+   {
+    "name": "L2TP",
+    "count": 668
+   },
+   {
+    "name": "MikroTik RouterOS API Service",
+    "count": 645
+   },
+   {
+    "name": "GoAhead Embedded Web Server",
+    "count": 568
+   },
+   {
+    "name": "MikroTik router ftpd",
+    "count": 483
+   },
+   {
+    "name": "AkamaiGHost",
+    "count": 352
+   },
+   {
+    "name": "Boa Web Server",
+    "count": 331
+   },
+   {
+    "name": "Dropbear sshd",
+    "count": 323
+   },
+   {
+    "name": "Ubiquiti AirRouter",
+    "count": 321
+   },
+   {
+    "name": "OpenResty",
+    "count": 276
+   },
+   {
+    "name": "Dahua-based DVR",
+    "count": 248
+   },
+   {
+    "name": "Remote Desktop Protocol",
+    "count": 247
+   },
+   {
+    "name": "ISC BIND",
+    "count": 198
+   }
+  ],
+  "listed": [
+   {
+    "name": "aad.plo.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "aaup.edu",
+    "sector": "education",
+    "count": 42
+   },
+   {
+    "name": "abbaszaki.plo.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "acas.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "adc.edu.ps",
+    "sector": "education",
+    "count": 1
+   },
+   {
+    "name": "addrsys.gov.ps",
+    "sector": "government",
+    "count": 4
+   },
+   {
+    "name": "alaqsa.edu.ps",
+    "sector": "education",
+    "count": 1
+   },
+   {
+    "name": "alazhar.edu.ps",
+    "sector": "education",
+    "count": 12
+   },
+   {
+    "name": "alistiqlal.edu.ps",
+    "sector": "education",
+    "count": 2
+   },
+   {
+    "name": "alsalam-center.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "amalyat109.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "andaleebamad.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "arabbank.ps",
+    "sector": "banks",
+    "count": 2
+   },
+   {
+    "name": "asvgs.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "auc.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "av.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "bankofpalestine.com",
+    "sector": "banks",
+    "count": 1
+   },
+   {
+    "name": "birzeit.edu",
+    "sector": "education",
+    "count": 16
+   },
+   {
+    "name": "ca.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "cdf.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "ci3-stage.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "citizen.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "courts.gov.ps",
+    "sector": "government",
+    "count": 1
+   },
+   {
+    "name": "crm.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "ctznaddr.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "da.plo.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "dair.plo.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "daralkalima.edu.ps",
+    "sector": "education",
+    "count": 1
+   },
+   {
+    "name": "dbiss.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "dci.plo.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "detulkarm.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "dfl-hassad.edu.ps",
+    "sector": "education",
+    "count": 3
+   },
+   {
+    "name": "dftp.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "dicq.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "doeh.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "dora.plo.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "drb.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "eapp.gov.ps",
+    "sector": "government",
+    "count": 4
+   },
+   {
+    "name": "elogin.gov.ps",
+    "sector": "government",
+    "count": 2
+   },
+   {
+    "name": "email.gov.ps",
+    "sector": "government",
+    "count": 24
+   },
+   {
+    "name": "eportal.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "eschool.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "eservices.gov.ps",
+    "sector": "government",
+    "count": 2
+   },
+   {
+    "name": "facb.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "fatehfrc.plo.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "fekra.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "fprint.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "gcps.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "gedcoboard.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "gmo.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "gmtc.sec.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "gp.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "gu.edu.ps",
+    "sector": "education",
+    "count": 6
+   },
+   {
+    "name": "gupe.plo.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "gupt.plo.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "hcc.plo.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "hebron.plo.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "hjc.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "hnc.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "hosting08.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "hosting10.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "hosting12.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "hosting16.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "hrcs.plo.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "icc.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "ics.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "inash.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "iqrad.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "is.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "israa.edu.ps",
+    "sector": "education",
+    "count": 2
+   },
+   {
+    "name": "iugaza.edu.ps",
+    "sector": "education",
+    "count": 17
+   },
+   {
+    "name": "jdoe.edu.ps",
+    "sector": "education",
+    "count": 2
+   },
+   {
+    "name": "jeelalamal.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "jenin.plo.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "jericho.plo.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "jiss.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "jpbc-school.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "jsub.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "ljc.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "lmis.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "mfae.gov.ps",
+    "sector": "government",
+    "count": 4
+   },
+   {
+    "name": "mne.gov.ps",
+    "sector": "government",
+    "count": 12
+   },
+   {
+    "name": "moa.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "moa1.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "mod.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "moehe.gov.ps",
+    "sector": "government",
+    "count": 1
+   },
+   {
+    "name": "mof.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "mofa.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "moh.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "moi.gov.ps",
+    "sector": "government",
+    "count": 1
+   },
+   {
+    "name": "moj.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "mol.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "mosa.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "mosd.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "mot.gov.ps",
+    "sector": "government",
+    "count": 1
+   },
+   {
+    "name": "mpwh.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "mqds.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "mtit.gov.ps",
+    "sector": "government",
+    "count": 1
+   },
+   {
+    "name": "muc.edu.ps",
+    "sector": "education",
+    "count": 11
+   },
+   {
+    "name": "mustaqbal.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "nablus.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "nablus.plo.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "najah.edu",
+    "sector": "education",
+    "count": 47
+   },
+   {
+    "name": "ncst.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "ncti.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "niet.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "noor-alquds.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "nooralquds.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "oaab.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "pcbs.gov.ps",
+    "sector": "government",
+    "count": 4
+   },
+   {
+    "name": "pcd.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "pcdc.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "pcn.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "pica.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "pla.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "plc.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "pmc.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "pml.sec.ps",
+    "sector": "government",
+    "count": 1
+   },
+   {
+    "name": "pmo.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "pncecs.plo.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "png.plo.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "police.sec.ps",
+    "sector": "government",
+    "count": 2
+   },
+   {
+    "name": "ptca.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "ptcdb.edu.ps",
+    "sector": "education",
+    "count": 5
+   },
+   {
+    "name": "ptuk.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "query.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "rawdat-elzuhur.edu.ps",
+    "sector": "education",
+    "count": 2
+   },
+   {
+    "name": "rb.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "rfs.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "ruc.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "salfeet.plo.ps",
+    "sector": "government",
+    "count": 1
+   },
+   {
+    "name": "salfit.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "scugaza.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "services.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "sfjc.sec.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "shiraa.gov.ps",
+    "sector": "government",
+    "count": 2
+   },
+   {
+    "name": "sicpal.sec.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "sirajalquds.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "ssoidp.gov.ps",
+    "sector": "government",
+    "count": 2
+   },
+   {
+    "name": "ssoidp02.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "st-dimitri.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "testcloudlinux.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "thc.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "topsleaders.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "tubas.plo.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "tulkarem.plo.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "tulkarm.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "ucas.edu.ps",
+    "sector": "education",
+    "count": 6
+   },
+   {
+    "name": "uou.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "up.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "vconf.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "webmail.gov.ps",
+    "sector": "government",
+    "count": 2
+   },
+   {
+    "name": "wosta.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "ws.gov.ps",
+    "sector": "government",
+    "count": 3
+   },
+   {
+    "name": "wuct.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "www.plo.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "zaytona.edu.ps",
+    "sector": "education",
+    "count": 0
+   },
+   {
+    "name": "zaytoona.edu.ps",
+    "sector": "education",
+    "count": 1
+   },
+   {
+    "name": "ziad.gov.ps",
+    "sector": "government",
+    "count": 0
+   },
+   {
+    "name": "zust.edu.ps",
+    "sector": "education",
+    "count": 1
+   }
+  ],
+  "updated": "2026-12-16T12:15:03+00:00"
+ },
+ "shodan_status": {
+  "state": "ok",
+  "updated": "2026-12-16T12:15:03+00:00"
+ },
+ "hudsonrock": {
+  "domains": [
+   {
+    "domain": "aad.plo.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "aaup.edu",
+    "sector": "education",
+    "employees": 21,
+    "users": 2066
+   },
+   {
+    "domain": "abbaszaki.plo.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "acas.edu.ps",
+    "sector": "education",
+    "employees": 4,
+    "users": 138
+   },
+   {
+    "domain": "adc.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 12
+   },
+   {
+    "domain": "addrsys.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "alaqsa.edu.ps",
+    "sector": "education",
+    "employees": 4,
+    "users": 2765
+   },
+   {
+    "domain": "alazhar.edu.ps",
+    "sector": "education",
+    "employees": 27,
+    "users": 2513
+   },
+   {
+    "domain": "alistiqlal.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 1
+   },
+   {
+    "domain": "alsalam-center.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "amalyat109.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 17
+   },
+   {
+    "domain": "andaleebamad.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 23
+   },
+   {
+    "domain": "arabbank.ps",
+    "sector": "banks",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "asvgs.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "auc.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 44
+   },
+   {
+    "domain": "av.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "bankofpalestine.com",
+    "sector": "banks",
+    "employees": 0,
+    "users": 790
+   },
+   {
+    "domain": "birzeit.edu",
+    "sector": "education",
+    "employees": 202,
+    "users": 3247
+   },
+   {
+    "domain": "ca.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "cdf.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 1
+   },
+   {
+    "domain": "ci3-stage.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "citizen.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "courts.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 1502
+   },
+   {
+    "domain": "crm.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "ctznaddr.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "da.plo.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "dair.plo.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "daralkalima.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 185
+   },
+   {
+    "domain": "dbiss.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "dci.plo.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "detulkarm.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 1
+   },
+   {
+    "domain": "dfl-hassad.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "dftp.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "dicq.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "doeh.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "dora.plo.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 6
+   },
+   {
+    "domain": "drb.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "eapp.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 1
+   },
+   {
+    "domain": "elogin.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 2659
+   },
+   {
+    "domain": "email.gov.ps",
+    "sector": "government",
+    "employees": 231,
+    "users": 191
+   },
+   {
+    "domain": "eportal.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "eschool.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 11868
+   },
+   {
+    "domain": "eservices.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 9
+   },
+   {
+    "domain": "facb.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "fatehfrc.plo.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "fekra.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "fprint.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "gcps.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "gedcoboard.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "gmo.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "gmtc.sec.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "gp.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 5
+   },
+   {
+    "domain": "gu.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 325
+   },
+   {
+    "domain": "gupe.plo.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "gupt.plo.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "hcc.plo.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "hebron.plo.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "hjc.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "hnc.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "hosting08.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 4
+   },
+   {
+    "domain": "hosting10.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 1
+   },
+   {
+    "domain": "hosting12.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "hosting16.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 12
+   },
+   {
+    "domain": "hrcs.plo.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "icc.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "ics.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "inash.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "iqrad.edu.ps",
+    "sector": "education",
+    "employees": 1,
+    "users": 3576
+   },
+   {
+    "domain": "is.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "israa.edu.ps",
+    "sector": "education",
+    "employees": 6,
+    "users": 452
+   },
+   {
+    "domain": "iugaza.edu.ps",
+    "sector": "education",
+    "employees": 197,
+    "users": 4932
+   },
+   {
+    "domain": "jdoe.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 64
+   },
+   {
+    "domain": "jeelalamal.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "jenin.plo.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "jericho.plo.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "jiss.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "jpbc-school.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "jsub.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "ljc.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 1
+   },
+   {
+    "domain": "lmis.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "mfae.gov.ps",
+    "sector": "government",
+    "employees": 14,
+    "users": 0
+   },
+   {
+    "domain": "mne.gov.ps",
+    "sector": "government",
+    "employees": 11,
+    "users": 67
+   },
+   {
+    "domain": "moa.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 5
+   },
+   {
+    "domain": "moa1.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "mod.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 1
+   },
+   {
+    "domain": "moehe.gov.ps",
+    "sector": "government",
+    "employees": 43,
+    "users": 16
+   },
+   {
+    "domain": "mof.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 11
+   },
+   {
+    "domain": "mofa.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 5
+   },
+   {
+    "domain": "moh.gov.ps",
+    "sector": "government",
+    "employees": 4,
+    "users": 565
+   },
+   {
+    "domain": "moi.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 257
+   },
+   {
+    "domain": "moj.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "mol.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "mosa.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 23
+   },
+   {
+    "domain": "mosd.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 264
+   },
+   {
+    "domain": "mot.gov.ps",
+    "sector": "government",
+    "employees": 15,
+    "users": 596
+   },
+   {
+    "domain": "mpwh.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "mqds.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "mtit.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 3
+   },
+   {
+    "domain": "muc.edu.ps",
+    "sector": "education",
+    "employees": 34,
+    "users": 288
+   },
+   {
+    "domain": "mustaqbal.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "nablus.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "nablus.plo.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "najah.edu",
+    "sector": "education",
+    "employees": 102,
+    "users": 5155
+   },
+   {
+    "domain": "ncst.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "ncti.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "niet.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 3
+   },
+   {
+    "domain": "noor-alquds.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "nooralquds.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "oaab.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 1
+   },
+   {
+    "domain": "pcbs.gov.ps",
+    "sector": "government",
+    "employees": 29,
+    "users": 379
+   },
+   {
+    "domain": "pcd.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 2
+   },
+   {
+    "domain": "pcdc.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "pcn.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 20
+   },
+   {
+    "domain": "pica.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "pla.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 3
+   },
+   {
+    "domain": "plc.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "pmc.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "pml.sec.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "pmo.gov.ps",
+    "sector": "government",
+    "employees": 8,
+    "users": 241
+   },
+   {
+    "domain": "pncecs.plo.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "png.plo.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "police.sec.ps",
+    "sector": "government",
+    "employees": 22,
+    "users": 21
+   },
+   {
+    "domain": "ptca.edu.ps",
+    "sector": "education",
+    "employees": 1,
+    "users": 1
+   },
+   {
+    "domain": "ptcdb.edu.ps",
+    "sector": "education",
+    "employees": 5,
+    "users": 672
+   },
+   {
+    "domain": "ptuk.edu.ps",
+    "sector": "education",
+    "employees": 65,
+    "users": 3165
+   },
+   {
+    "domain": "query.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "rawdat-elzuhur.edu.ps",
+    "sector": "education",
+    "employees": null,
+    "users": null
+   },
+   {
+    "domain": "rb.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "rfs.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 7
+   },
+   {
+    "domain": "ruc.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 120
+   },
+   {
+    "domain": "salfeet.plo.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 66
+   },
+   {
+    "domain": "salfit.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "scugaza.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "services.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "sfjc.sec.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "shiraa.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 45
+   },
+   {
+    "domain": "sicpal.sec.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "sirajalquds.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "ssoidp.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 10734
+   },
+   {
+    "domain": "ssoidp02.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 1044
+   },
+   {
+    "domain": "st-dimitri.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "testcloudlinux.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "thc.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "topsleaders.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "tubas.plo.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "tulkarem.plo.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "tulkarm.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 24
+   },
+   {
+    "domain": "ucas.edu.ps",
+    "sector": "education",
+    "employees": 373,
+    "users": 2089
+   },
+   {
+    "domain": "uou.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 102
+   },
+   {
+    "domain": "up.edu.ps",
+    "sector": "education",
+    "employees": null,
+    "users": null
+   },
+   {
+    "domain": "vconf.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "webmail.gov.ps",
+    "sector": "government",
+    "employees": 112,
+    "users": 0
+   },
+   {
+    "domain": "wosta.edu.ps",
+    "sector": "education",
+    "employees": null,
+    "users": null
+   },
+   {
+    "domain": "ws.gov.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "wuct.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 1
+   },
+   {
+    "domain": "www.plo.ps",
+    "sector": "government",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "zaytona.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 0
+   },
+   {
+    "domain": "zaytoona.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 3
+   },
+   {
+    "domain": "ziad.gov.ps",
+    "sector": "government",
+    "employees": null,
+    "users": null
+   },
+   {
+    "domain": "zust.edu.ps",
+    "sector": "education",
+    "employees": 0,
+    "users": 41
+   }
+  ],
+  "updated": "2026-12-16T12:25:44+00:00"
+ }
+}
