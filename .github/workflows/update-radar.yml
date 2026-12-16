@@ -1,4 +1,3 @@
-
 name: Update Zaytoun Radar
 
 on:
@@ -46,14 +45,17 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
+          if git ls-files | grep -qi "shodan_private"; then echo "A private report is in the repository"; exit 1; fi
+
           git add data.json
 
-          if [ -f history.json ]; then
-            git add history.json
-          fi
+          for f in history.json details.json; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
 
           if ! git diff --cached --quiet; then
             git commit -m "Update Zaytoun Radar data"
+            git pull --rebase origin main
             git push origin HEAD:main
           else
             echo "No data changes to commit"
@@ -66,7 +68,9 @@ jobs:
         run: |
           mkdir -p _site
           cp index.html data.json _site/
-          if [ -f history.json ]; then cp history.json _site/; fi
+          for f in history.json details.json; do
+            if [ -f "$f" ]; then cp "$f" _site/; fi
+          done
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v3
