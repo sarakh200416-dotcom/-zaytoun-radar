@@ -226,7 +226,12 @@ def apply_urlhaus(data, rows, today=None):
         "source": "abuse.ch URLhaus"})
 
 # ---------- Shodan ----------
-HISTORY = os.path.join(HERE, "history.json")
+# history.json lives next to data.json, in the folder the website serves, so the page can fetch it.
+# Older versions wrote it to collector/history.json, which the website could not reach. That file is still
+# read (its entries are merged in, never deleted) but nothing writes to it any more.
+HISTORY = os.path.join(os.path.dirname(DATA), "history.json")
+LEGACY_HISTORY = os.path.join(HERE, "history.json")
+SNAPSHOT_DAYS = 400     # snapshots are kept this long; the page shows 7, 30 or 90 days
 
 def shodan_total():
     """Number of internet-facing hosts Shodan lists in Palestine. The count call uses no query credits."""
@@ -237,11 +242,44 @@ def shodan_total():
         raise RuntimeError("Shodan returned a total of 0 for country:PS")
     return total
 
-def load_history():
+def _read_history_file(path):
+    """Returns (dict, ok). A file that exists but cannot be parsed is renamed, never overwritten."""
+    if not os.path.exists(path):
+        return {}, True
     try:
-        return json.load(open(HISTORY, encoding="utf-8"))
+        d = json.load(open(path, encoding="utf-8"))
+        if isinstance(d, dict):
+            return d, True
     except (OSError, ValueError):
-        return {}
+        pass
+    bad = path + ".corrupt-" + datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S")
+    try:
+        os.replace(path, bad)
+        print("   history file could not be read; kept as", os.path.basename(bad))
+    except OSError:
+        pass
+    return {}, False
+
+def load_history():
+    hist, _ = _read_history_file(HISTORY)
+    if os.path.abspath(LEGACY_HISTORY) != os.path.abspath(HISTORY) and os.path.exists(LEGACY_HISTORY):
+        try:
+            old = json.load(open(LEGACY_HISTORY, encoding="utf-8"))
+        except (OSError, ValueError):
+            old = {}
+        for key in ("exposed", "risky", "creds"):
+            if isinstance(old.get(key), dict):
+                dst = hist.setdefault(key, {})
+                for day, v in old[key].items():
+                    dst.setdefault(day, v)        # an entry already in the new file wins
+    return hist
+
+def save_history(hist):
+    os.makedirs(os.path.dirname(HISTORY), exist_ok=True)
+    tmp = HISTORY + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(hist, f, ensure_ascii=False, indent=1)
+    os.replace(tmp, HISTORY)
 
 def apply_shodan(data, total, today=None):
     today = today or datetime.now(timezone.utc).date()
@@ -250,7 +288,7 @@ def apply_shodan(data, total, today=None):
     series[str(today)] = total
     for d in sorted(series)[:-60]:      # keep the last 60 days
         del series[d]
-    json.dump(hist, open(HISTORY, "w", encoding="utf-8"), indent=1)
+    save_history(hist)
     # change vs the stored value closest to 7 days ago (between 5 and 9 days back); none if no history yet
     change = None
     for back in (7, 6, 8, 5, 9):
@@ -301,7 +339,7 @@ def apply_shodan_risky(data, counts, today=None):
     series[today] = total
     for d in sorted(series)[:-60]:
         del series[d]
-    json.dump(hist, open(HISTORY, "w", encoding="utf-8"), indent=1)
+    save_history(hist)
     cards = []
     by_port = {p: (sev, name, why) for p, sev, name, why in RISKY}
     for port, n in counts:
@@ -316,6 +354,70 @@ def apply_shodan_risky(data, counts, today=None):
             "source": "Shodan"})
     keep = [t for t in data.get("threats", []) if not str(t.get("id", "")).startswith("auto-shodan-")]
     data["threats"] = cards + keep
+
+# ---------- History snapshots ----------
+# One snapshot per indicator per day (the UTC date of the collection). It is written only when the source that
+# fills the indicator succeeded in this run. If a source fails, nothing is written for it: no zero, no copy of the
+# old value. When a source succeeds more than once in a day, the latest success replaces that day's snapshot.
+# Snapshot fields: value, source, taken (when it was saved, UTC), source_updated (the source's own last successful
+# update, UTC), state ("fresh" for a new collection, "migrated" for entries moved from the older series, whose
+# collection time was not recorded). The creds snapshot also keeps the number of domains checked and the
+# per-sector split. Nothing is created for days before collection started.
+SNAPSHOT_OF = {"cloudflare": ["attack_trend"], "cloudflare_target": ["attacks"], "abusech": ["links"],
+               "shodan": ["exposed"], "hudsonrock": ["creds"]}
+
+def record_snapshots(data, ok_at, failed_at=None):
+    """ok_at / failed_at: {source name: timestamp} for the sources that succeeded / failed in this run.
+    A failure is logged under "failures" (no value) only for a day that has no successful snapshot."""
+    hist = load_history()
+    # Daily Shodan totals that an earlier version stored under series.exposed. The original is left in place.
+    for day, v in (hist.get("series", {}).get("exposed") or {}).items():
+        if isinstance(v, (int, float)) and not isinstance(v, bool):
+            hist.setdefault("exposed", {}).setdefault(day, v)
+    snaps = hist.setdefault("snapshots", {})
+    by_id = {m["id"]: m for m in data["metrics"]}
+    for source, ts in ok_at.items():
+        for ind in SNAPSHOT_OF.get(source, []):
+            m = by_id.get(ind)
+            if not m or m.get("value") is None or isinstance(m["value"], bool):
+                continue                       # a missing figure is never stored as 0
+            day = ts[:10]
+            value = m["value"]
+            if ind == "attacks":               # the card shows the share rounded to 3 decimals; keep Cloudflare's own figure in the history
+                raw = data.get("signals", {}).get("cloudflare", {}).get("share")
+                if isinstance(raw, (int, float)) and not isinstance(raw, bool):
+                    value = raw
+            snap = {"value": value, "source": m.get("source"), "taken": ts,
+                    "source_updated": data.get("sources_updated", {}).get(source, ts), "state": "fresh"}
+            if ind == "creds":
+                pair = hist.get("creds", {}).get(day)
+                if isinstance(pair, list) and len(pair) == 2:
+                    snap["domains"] = pair[1]
+                snap["by_sector"] = [{"label": i["label"], "value": i["value"]} for i in data.get("sectors", {}).get("items", [])]
+            snaps.setdefault(ind, {})[day] = snap
+    # entries from the older series become snapshots too (once; existing snapshots are never replaced)
+    for day, v in hist.get("exposed", {}).items():
+        if isinstance(v, (int, float)) and not isinstance(v, bool):
+            snaps.setdefault("exposed", {}).setdefault(day, {"value": v, "source": "Shodan", "taken": None,
+                                                              "source_updated": None, "state": "migrated"})
+    for day, pair in hist.get("creds", {}).items():
+        if isinstance(pair, list) and len(pair) == 2 and isinstance(pair[0], (int, float)):
+            snaps.setdefault("creds", {}).setdefault(day, {"value": pair[0], "domains": pair[1], "source": "Hudson Rock",
+                                                           "taken": None, "source_updated": None, "state": "migrated"})
+    fails = hist.setdefault("failures", {})
+    for source, ts in (failed_at or {}).items():
+        for ind in SNAPSHOT_OF.get(source, []):
+            if ts[:10] not in snaps.get(ind, {}):
+                fails.setdefault(ind, {})[ts[:10]] = ts
+    for ind in fails:
+        fails[ind] = {d: t for d, t in sorted(fails[ind].items())[-SNAPSHOT_DAYS:] if d not in snaps.get(ind, {})}
+    for ind in list(snaps):
+        series = dict(sorted(snaps[ind].items()))            # oldest first, easy to read and to diff
+        snaps[ind] = {d: series[d] for d in sorted(series)[-SNAPSHOT_DAYS:]}
+    hist["version"] = 2
+    hist["note"] = ("snapshots: one per indicator per day (UTC date of collection), written only after the source "
+                    "succeeded. The keys exposed, risky and creds are the older series, kept as they were.")
+    save_history(hist)
 
 # ---------- Hudson Rock: accounts found in infostealer logs, by sector ----------
 # Uses the free lookup https://cavalier.hudsonrock.com/api/json/v2/osint-tools/search-by-domain?domain=...  (no API key).
@@ -409,7 +511,7 @@ def apply_hudsonrock(data):
     series[str(today)] = [total, ok]
     for d in sorted(series)[:-60]:
         del series[d]
-    json.dump(hist, open(HISTORY, "w", encoding="utf-8"), indent=1)
+    save_history(hist)
     change = None                       # only against a day-7 value computed from the same number of domains
     for back in (7, 6, 8, 5, 9):
         old = series.get(str(today - timedelta(days=back)))
@@ -582,6 +684,7 @@ def main():
     data = load_data()
     live, stale = set(data.get("live", [])), set()
     succeeded = 0
+    ok_at, failed_at = {}, {}
     for name, run in (("cloudflare", lambda: apply_cloudflare(data, cloudflare_daily(), _safe(cloudflare_origin_rank))),
                       ("cloudflare_target", lambda: apply_target_share(data, cloudflare_target_share(), _safe(cloudflare_target_baseline))),
                       ("cloudflare_outages", lambda: apply_outages(data, cloudflare_outages())),
@@ -593,6 +696,7 @@ def main():
             run()
             ts = now_utc()                      # collection time of this source
             mark_source(data, name, True, ts)
+            ok_at[name] = ts
             succeeded += 1
             live.add(name)
             print(name + ": OK")
@@ -601,7 +705,14 @@ def main():
         except Exception as e:  # keep the previous values and their old dates, mark stale, carry on
             mark_source(data, name, False, None)
             stale.add(name)
+            failed_at[name] = now_utc()
             print(name + ": FAILED, keeping previous values:", e)
+    if ok_at or failed_at:
+        try:
+            record_snapshots(data, ok_at, failed_at)
+        except Exception as e:           # history must never block publishing the current figures
+            print("history: snapshots NOT saved:", e)
+            stale.add("history")
     apply_manual(data)
     data["metrics"].sort(key=lambda m: ORDER.get(m["id"], 99))
     data["live"], data["stale"] = sorted(live), sorted(stale)

@@ -81,6 +81,9 @@ section{display:flex;flex-direction:column;gap:12px;min-width:0}
 .inds{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:8px}
 .inds li{display:flex;flex-direction:column;border:1px solid var(--line);border-inline-start:4px solid var(--accent);border-radius:8px;padding:10px 12px}
 .inds li.out{border-style:dashed;border-inline-start-style:dashed;border-inline-start-color:var(--ink-2)}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin:6px 0 0;font-size:13px}
+.facts dt{font-weight:500;color:var(--ink-2)} .facts dd{margin:0}
+.inds li b{font-size:14.5px}
 .assess ol{margin:8px 0;padding-inline-start:20px}
 .cards{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
 .card{grid-column:span 2;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:8px;min-width:0}
@@ -111,6 +114,11 @@ details p{margin-top:6px;color:var(--ink-2)}
 .chart{position:relative;direction:ltr;margin-block:8px}
 .chart svg{display:block;width:100%;touch-action:pan-y}
 .tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:12px;padding:5px 9px;border-radius:5px;white-space:nowrap;transform:translate(-50%,-115%)}
+.sw{display:inline-block;width:12px;height:12px;background:repeating-linear-gradient(45deg,transparent 0 3px,var(--ink-2) 3px 4px);opacity:.55;border:1px solid var(--ink-2);vertical-align:-2px;margin-inline-end:6px}
+.tblwrap{overflow-x:auto;margin-top:6px}
+.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.tbl th,.tbl td{padding:5px 10px;border-bottom:1px solid var(--line);text-align:start;white-space:nowrap}
+.tbl td{font-variant-numeric:tabular-nums}
 .big-share{font-size:42px;font-weight:600;line-height:1.2;margin-block:6px}
 
 .svc{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:4px 16px}
@@ -227,7 +235,20 @@ ar:{dir:'rtl',other:'English',theme:'الوضع',tag:'رصد دوري للتهد
  diff:'الرسم يقيس ما يخرج من الشبكات الفلسطينية (المصدر). والنسبة تقيس ما يصل إلى مواقع مسجّلة في فلسطين (الوجهة). لا يُقارن أحدهما بالآخر.',
  days:'يومًا',daysFew:'أيام',rel:'القيمة النسبية',howRead:'كيف نقرأ هذا الرسم؟',ofAll:'من الهجمات العالمية',
  history:'السجل التاريخي',hExposed:'المضيفون المكشوفون',hCreds:'سجلات Hudson Rock',
- hNone:'لا يتوفر سجل تاريخي كافٍ بعد.',hSame:'تُعرض فقط الأيام التي غطّت العدد نفسه من النطاقات.',
+ hIntro:'تُحفظ لقطة واحدة لكل مؤشر في اليوم، عند نجاح جمع بياناته، ويُعتمد آخر جمع ناجح في اليوم (التاريخ بتوقيت UTC). لا تُنشأ قيم لأيام سبقت بدء الجمع. الأيام التي لم تُجمع فيها بيانات تظهر فراغات مظلّلة، وليست أصفارًا.',
+ hGap:'يوم بلا بيانات',hFail:'تعذّر الجمع',hDom:'{d} نطاقًا',hTotalDays:'عدد أيام البيانات المتوفرة في السجل: {n}',hLast:'آخر جمع ناجح محفوظ',hMixed:'تغيّر عدد النطاقات المشمولة خلال الفترة، لذلك ينقطع الخط عند التغيير ولا تصح المقارنة المباشرة.',hDays:'{n} من {r} يومًا في الفترة المختارة فيها بيانات.',
+ hStart:'بدأ جمع البيانات التاريخية، وسيتم تحديث الرسم مع عمليات الجمع القادمة.',
+ hNoSnap:'لا توجد لقطات محفوظة لهذا المؤشر بعد. تُحفظ أول لقطة عند أول جمع ناجح.',
+ hOutside:'لا توجد لقطات ضمن الفترة المختارة. آخر لقطة بتاريخ {d}.',
+ hNoFile:'تعذّر تحميل ملف السجل التاريخي (history.json).',
+ hHidden:'أُخفي {n} يومًا في هذه الفترة لأنها غطّت عددًا مختلفًا من النطاقات، فلا تصح مقارنتها.',
+ hSame:'تُعرض فقط الأيام التي غطّت {d} نطاقًا، وهو العدد في آخر جمع.',
+ hTable:'عرض الأرقام في جدول',hDate:'التاريخ',hVal:'القيمة',hAt:'وقت الجمع',hMig:'قبل تسجيل وقت الجمع',hTotal:'الإجمالي',
+ hn:{exposed:'الأرقام هي المضيفون الذين يرصدهم Shodan. الارتفاع أو الانخفاض لا يعني بالضرورة حدوث اختراقات أو إصلاحها، والمضيف المكشوف ليس جهازًا مخترقًا.',
+  creds:'القيم هي سجلات مرتبطة بالنطاقات المرصودة في نتائج Hudson Rock، وقد تتكرر. ليست أشخاصًا ولا حسابات فريدة ولا أجهزة مصابة. التوزيع حسب القطاع متاح في الجدول.',
+  links:'عدد الروابط الخبيثة المتصلة بفلسطين التي أُضيفت خلال 7 أيام تنتهي في تاريخ اللقطة. النافذة متحركة، فتتداخل أيام اللقطات المتجاورة.',
+  attacks:'حصة المواقع المسجّلة في فلسطين من الهجمات العالمية على Cloudflare، على نافذة متحركة من 7 أيام.',
+  attack_trend:'متوسط 7 أيام على مقياس نسبي من Cloudflare، وليس عدد هجمات. يُعاد حساب المقياس مع كل جمع (1 = أنشط يوم في آخر 30 يومًا)، فالمقارنة بين الأيام تقريبية. الرسم اليومي لـ 30 يومًا موجود أعلاه.'},
  tech:'المؤشرات الأمنية والتفاصيل الفنية',techNote:'المكشوف لا يعني المخترق. الأرقام تخص خدمات يمكن الوصول إليها من الإنترنت.',
  hosts:'مضيف',noCount:'لا يوجد رقم',what:'ما هي الخدمة؟',risk:'لماذا يشكّل كشفها خطرًا؟',comp:'هل يعني الكشف اختراقًا؟',compA:'لا. يعني أن الخدمة يمكن الوصول إليها من الإنترنت فقط.',
  svc:{23:['Telnet','بروتوكول قديم للتحكم بالأجهزة عن بُعد.'],3389:['سطح المكتب البعيد (RDP)','خدمة من Windows لاستخدام الحاسوب عن بُعد.'],445:['مشاركة الملفات (SMB)','خدمة لمشاركة الملفات والطابعات داخل الشبكات.'],21:['FTP','بروتوكول قديم لنقل الملفات.']},
@@ -269,7 +290,20 @@ en:{dir:'ltr',other:'العربية',theme:'Theme',tag:'Scheduled cyber-threat w
  diff:'The chart measures traffic leaving Palestinian networks (origin). The percentage measures attacks arriving at Palestine-registered websites (destination). The two are not comparable.',
  days:'days',daysFew:'days',rel:'Relative value',howRead:'How to read this chart',ofAll:'of worldwide attacks',
  history:'History',hExposed:'Exposed hosts',hCreds:'Hudson Rock records',
- hNone:'Not enough history yet.',hSame:'Only days covering the same number of domains are shown.',
+ hIntro:'One snapshot per indicator per day is saved when its source is collected successfully; the last successful collection of the day is kept (dates are UTC). No values are created for days before collection started. Days with no collected data appear as shaded gaps, not as zeros.',
+ hGap:'Day with no data',hFail:'Collection failed',hDom:'{d} domains',hTotalDays:'Days of data available in the history: {n}',hLast:'Last successful saved collection',hMixed:'The number of covered domains changed in this range, so the line breaks at the change and the values are not directly comparable.',hDays:'{n} of {r} days in the selected range have data.',
+ hStart:'Historical data collection has started. The chart will update with the next collections.',
+ hNoSnap:'No snapshots are saved for this indicator yet. The first one is saved at the first successful collection.',
+ hOutside:'No snapshots fall in the selected range. The latest snapshot is from {d}.',
+ hNoFile:'The history file (history.json) could not be loaded.',
+ hHidden:'{n} days in this range are hidden because they covered a different number of domains and cannot be compared.',
+ hSame:'Only days that covered {d} domains are shown, the number in the latest collection.',
+ hTable:'Show the numbers as a table',hDate:'Date',hVal:'Value',hAt:'Collected',hMig:'Before collection time was recorded',hTotal:'Total',
+ hn:{exposed:'The numbers are hosts that Shodan observes. A rise or fall does not necessarily mean that compromises happened or were fixed, and an exposed host is not a compromised device.',
+  creds:'The values are records tied to the monitored domains in Hudson Rock results, and they may repeat. They are not people, unique accounts or infected devices. The split by sector is in the table.',
+  links:'Malicious links tied to Palestine that were added in the 7 days ending on the snapshot date. The window moves, so snapshots on neighbouring days overlap.',
+  attacks:'The share of worldwide attacks on Cloudflare sites that go to Palestine-registered sites, over a moving 7-day window.',
+  attack_trend:'A 7-day average on a Cloudflare relative scale. It is not an attack count. The scale is recalculated at each collection (1 = busiest day in the last 30 days), so comparing days is approximate. The 30-day daily chart is above.'},
  tech:'Security indicators and technical details',techNote:'Exposed does not mean compromised. These count services reachable from the internet.',
  hosts:'hosts',noCount:'No figure',what:'What is this service?',risk:'Why is exposure risky?',comp:'Does exposure mean compromise?',compA:'No. It only means the service can be reached from the internet.',
  svc:{23:['Telnet','An old protocol for controlling devices remotely.'],3389:['Remote Desktop (RDP)','A Windows service for using a computer remotely.'],445:['SMB file sharing','A service for sharing files and printers inside a network.'],21:['FTP','An old protocol for transferring files.']},
@@ -311,33 +345,35 @@ const ICONS={
 const A={
 ar:{title:'مستوى التهديد السيبراني الوطني',insufficient:'بيانات غير كافية',auto:'تقييم آلي',manual:'تقييم محلل',of:'من 100',
  notYet:'لم يُجرَ تقييم آلي بعد. يظهر بعد التشغيل القادم لجامع البيانات.',
- why:{ok:(n,m)=>`يستند التقييم إلى ${n} من ${m} مؤشرات.`,quiet:'لم تسجّل المؤشرات المتاحة ارتفاعًا غير معتاد. هذا لا يعني عدم وجود تهديدات.',top:x=>'أبرز ما رفع الدرجة: '+x+'.',floor:'الدرجة مرفوعة إلى حد أدنى بسبب حادثة سيبرانية مؤكدة.',short:(c,m)=>`المؤشرات الموثوقة المتاحة تغطي ${c} من 100 من الوزن، والحد الأدنى ${m} مع توفر URLhaus أو Cloudflare. غياب البيانات لا يعني انعدام الخطر.`},
+ why:{ok:()=>'',quiet:'لم تسجّل المؤشرات المتاحة ارتفاعًا غير معتاد. هذا لا يعني عدم وجود تهديدات.',top:x=>'أبرز ما رفع الدرجة: '+x+'.',floor:'الدرجة مرفوعة إلى حد أدنى بسبب حادثة سيبرانية مؤكدة.',short:()=>'لا تتوفر بيانات موثوقة كافية لتقدير مستوى التهديد حاليًا. غياب البيانات لا يعني انعدام الخطر.'},
  conf:{good:'ثقة جيدة',limited:'ثقة محدودة'},assessed:'وقت التقييم',fresh:'التقييم محدّث',old:'التقييم غير محدّث: مضى عليه أكثر من 24 ساعة',
- counts:(i,e)=>`المؤشرات المحتسبة: ${i}. المستبعدة: ${e}.`,incidents:n=>`حوادث مؤكدة خلال 14 يومًا: ${n}. عدم تسجيل حادثة لا يعني عدم وقوعها.`,
+ counts:(i,n)=>`يعتمد التقييم على ${['','مؤشر واحد متاح','مؤشرين متاحين','ثلاثة مؤشرات متاحة','أربعة مؤشرات متاحة'][i]} من أصل ${['','','','ثلاثة','أربعة'][n]}.`,partial:'قد لا تشمل النتيجة جميع المؤشرات بسبب عدم توفر بيانات موثوقة لبعض المصادر.',incidents:n=>`حوادث سيبرانية مؤكدة خلال آخر 14 يومًا: ${n}.`,incidentsNote:'عدم تسجيل حادثة لا يعني عدم وقوعها.',
  autoSays:'التقييم الآلي للمقارنة: ',
- name:{urlhaus:'أسماء مضيفين فلسطينية عليها روابط خبيثة جديدة (URLhaus)',cloudflare:'الهجمات على المواقع المسجّلة في فلسطين مقارنة بالمعتاد (Cloudflare)',hudsonrock:'النمو الأسبوعي لسجلات التعرّض (Hudson Rock)',shodan:'انكشاف الخدمات الخطرة مقارنة بالمعتاد (Shodan)'},
+ name:{urlhaus:'مواقع فلسطينية مرتبطة بروابط خبيثة جديدة',cloudflare:'حصة الهجمات على المواقع الفلسطينية مقارنة بالمعتاد',hudsonrock:'نمو سجلات التعرّض الأسبوعي',shodan:'انكشاف الخدمات الخطرة مقارنة بالمعتاد'},
+ desc:{urlhaus:'عدد المواقع الفلسطينية المدرجة التي ظهرت عليها روابط خبيثة جديدة خلال آخر 7 أيام.',cloudflare:'حصة المواقع المسجّلة في فلسطين من الهجمات العالمية على Cloudflare هذا الأسبوع، مقارنة بمتوسط الأسابيع الأربعة السابقة.',hudsonrock:'نمو عدد سجلات التعرّض المرتبطة بالنطاقات المرصودة عن الأسبوع السابق.',shodan:'عدد الخدمات الخطرة المكشوفة على الإنترنت في فلسطين مقارنة بمتوسطها الحديث.'},
  short:{urlhaus:'الروابط الخبيثة',cloudflare:'الهجمات على المواقع',hudsonrock:'سجلات التعرّض',shodan:'الخدمات المكشوفة'},
- unit:{urlhaus:v=>v+' مضيف',cloudflare:v=>v+'× المعتاد',hudsonrock:v=>v+'% أسبوعيًا',shodan:v=>v+'% عن المعتاد'},
+ unit:{urlhaus:v=>v+(v===1?' موقع':' مواقع'),cloudflare:v=>v+' من المعدل المعتاد',hudsonrock:v=>v+'% عن الأسبوع السابق',shodan:v=>v+'% عن المعتاد'},
  reason:{failed:'فشل آخر تحديث للمصدر',never:'لم يُجمع من هذا المصدر بعد',old:'البيانات قديمة',no_data:'لا توجد بيانات',no_baseline:'لا يوجد سجل سابق كافٍ للمقارنة'},
- included:'محتسب',excluded:'مستبعد',weight:'الوزن',points:'النقاط',how:'كيف تم احتساب مستوى التهديد؟',bands:'حدود النقاط (القيمة: النقاط)',above:'أعلى',upto:'حتى',
+ included:'محتسب',excluded:'غير متاحة حاليًا',weight:'الوزن',points:'النقاط',value:'القيمة المرصودة',impact:'التأثير على التقييم',impactOf:n=>n+' من 100',lastUpd:'آخر تحديث',how:'كيف يتم احتساب مستوى التهديد؟',bands:'حدود النقاط (القيمة: النقاط)',above:'أعلى',upto:'حتى',
  steps:['لكل مؤشر نقاط من 0 إلى 100 حسب حدوده، وله وزن يعكس موثوقيته وصلته: URLhaus ‏40، Cloudflare ‏30، Hudson Rock ‏20، Shodan ‏10.','الدرجة هي المتوسط المرجّح للمؤشرات الحديثة فقط. المؤشر غير المتاح أو القديم يُستبعد ولا يُحسب صفرًا.','يلزم وزن متاح لا يقل عن 60 ويتضمن URLhaus أو Cloudflare. وما دون 80 يوصف بثقة محدودة.','الحادثة المؤكدة الموثقة برابط خلال 14 يومًا ترفع الدرجة إلى حد أدنى: متوسطة 20، عالية 45، حرجة 70.','المستويات: 0–19 منخفض، 20–44 حذر، 45–69 مرتفع، 70–100 حرج.','لا تُحتسب: الهجمات الصادرة من الشبكات الفلسطينية، ولا إجمالي المضيفين المكشوفين، ولا الأرقام العالمية لـ Hudson Rock، ولا التنبيهات العامة.','الحدود والأوزان تقديرية وليست معيارًا معتمدًا. «منخفض» يعني عدم رصد ارتفاع غير معتاد، لا الأمان التام.']},
 en:{title:'National cyber threat level',insufficient:'Insufficient data',auto:'Automatic assessment',manual:'Analyst assessment',of:'out of 100',
  notYet:'No automatic assessment yet. It appears after the next collector run.',
- why:{ok:(n,m)=>`Based on ${n} of ${m} indicators.`,quiet:'The available indicators show no unusual increase. This does not mean there are no threats.',top:x=>'Main contributors: '+x+'.',floor:'The score is raised to a minimum because of a confirmed cyber incident.',short:(c,m)=>`The reliable indicators available cover ${c} of 100 weight. At least ${m} is needed, including URLhaus or Cloudflare. Missing data does not mean no risk.`},
+ why:{ok:()=>'',quiet:'The available indicators show no unusual increase. This does not mean there are no threats.',top:x=>'Main contributors: '+x+'.',floor:'The score is raised to a minimum because of a confirmed cyber incident.',short:()=>'There is not enough reliable data to estimate the threat level right now. Missing data does not mean no risk.'},
  conf:{good:'Good confidence',limited:'Limited confidence'},assessed:'Assessed',fresh:'Assessment is current',old:'Assessment is stale: more than 24 hours old',
- counts:(i,e)=>`Indicators included: ${i}. Excluded: ${e}.`,incidents:n=>`Confirmed incidents in the last 14 days: ${n}. None recorded does not mean none happened.`,
+ counts:(i,n)=>`The assessment is based on ${i} of ${n} available indicators.`,partial:'The result may not include every indicator because reliable data was unavailable for some sources.',incidents:n=>`Confirmed cyber incidents in the last 14 days: ${n}.`,incidentsNote:'None recorded does not mean none happened.',
  autoSays:'Automatic result for comparison: ',
- name:{urlhaus:'Palestinian hostnames with new malicious links (URLhaus)',cloudflare:'Attacks on Palestine-registered sites against usual (Cloudflare)',hudsonrock:'Weekly growth in exposure records (Hudson Rock)',shodan:'Risky service exposure against usual (Shodan)'},
+ name:{urlhaus:'Palestinian sites linked to new malicious links',cloudflare:'Share of attacks on Palestinian sites compared with usual',hudsonrock:'Weekly growth in exposure records',shodan:'Risky service exposure compared with usual'},
+ desc:{urlhaus:'Number of listed Palestinian sites that had new malicious links in the last 7 days.',cloudflare:'Palestine-registered sites’ share of worldwide attacks on Cloudflare this week, compared with the average of the previous four weeks.',hudsonrock:'Growth in exposure records tied to monitored domains since last week.',shodan:'Risky services exposed to the internet in Palestine compared with their recent average.'},
  short:{urlhaus:'malicious links',cloudflare:'attacks on websites',hudsonrock:'exposure records',shodan:'exposed services'},
- unit:{urlhaus:v=>v+' hosts',cloudflare:v=>v+'× usual',hudsonrock:v=>v+'% per week',shodan:v=>v+'% vs usual'},
+ unit:{urlhaus:v=>v+(v===1?' site':' sites'),cloudflare:v=>v+'× the usual rate',hudsonrock:v=>v+'% vs last week',shodan:v=>v+'% vs usual'},
  reason:{failed:'The latest update of this source failed',never:'Nothing collected from this source yet',old:'Data is too old',no_data:'No data',no_baseline:'Not enough earlier data to compare with'},
- included:'Included',excluded:'Excluded',weight:'Weight',points:'Points',how:'How was the threat level calculated?',bands:'Point thresholds (value: points)',above:'above',upto:'up to',
+ included:'Included',excluded:'Currently unavailable',weight:'Weight',points:'Points',value:'Measured value',impact:'Effect on the assessment',impactOf:n=>n+' out of 100',lastUpd:'Last updated',how:'How is the threat level calculated?',bands:'Point thresholds (value: points)',above:'above',upto:'up to',
  steps:['Each indicator earns 0 to 100 points from its thresholds and has a weight for its reliability and relevance: URLhaus 40, Cloudflare 30, Hudson Rock 20, Shodan 10.','The score is the weighted average of fresh indicators only. A missing or old indicator is left out, not counted as zero.','At least 60 weight must be available, including URLhaus or Cloudflare. Below 80 is labelled limited confidence.','A confirmed incident with a reference link in the last 14 days raises the score to a minimum: medium 20, high 45, critical 70.','Levels: 0–19 Low, 20–44 Guarded, 45–69 High, 70–100 Critical.','Not counted: attacks leaving Palestinian networks, total exposed hosts, worldwide Hudson Rock figures and general advisories.','Weights and thresholds are judgment calls, not a validated standard. Low means no unusual increase was seen, not that everything is safe.']}
 };
 let howOpen=false;
 
 /* ---------- Helpers ---------- */
-let D=null,H=null,L='ar',range=30,hist='exposed';
+let D=null,H=null,HERR=false,L='ar',range=30,hrange=30;
 try{const s=localStorage.getItem('zr-lang'); if(s==='en'||s==='ar') L=s;}catch(e){}
 const $=id=>document.getElementById(id);
 const t=()=>T[L];
@@ -393,7 +429,7 @@ function levelBand(){
   else if(!lv) why=a.why.short(r.coverage,r.min_coverage);
   else{
     const top=used.filter(x=>x.points>0).sort((p,q)=>q.points*q.weight-p.points*p.weight).slice(0,2).map(x=>a.short[x.id]);
-    why=[r.weighted_score!=null?a.why.ok(used.length,rows.length):'',r.floor!=null&&r.score===r.floor?a.why.floor:top.length?a.why.top(top.join(s.sep)):a.why.quiet].filter(Boolean).join(' ');
+    why=[r.floor!=null&&r.score===r.floor?a.why.floor:top.length?a.why.top(top.join(s.sep)):a.why.quiet].filter(Boolean).join(' ');
   }
   const left=el('div');
   add(left,el('h1',null,a.title),el('div','name',lv?s.levels[lv]:a.insufficient),el('p',null,why));
@@ -420,19 +456,22 @@ function levelBand(){
 }
 function assessmentDetails(){
   const s=t(),a=A[L],r=D.assessment,p=el('div','panel assess');
-  if(r){
-    const rows=r.indicators,used=rows.filter(x=>x.included);
-    p.append(el('p',null,a.counts(used.length,rows.length-used.length)));
+  const rows=(r&&r.indicators)||[],used=rows.filter(x=>x.included),out=rows.filter(x=>!x.included);
+  if(r&&r.status==='ok'&&!(D.threat_source==='manual')){
+    p.append(el('p',null,a.counts(used.length,rows.length)));
     const list=el('ul','inds');
-    rows.forEach(x=>{
-      const li=el('li',x.included?'':'out');
-      const state=x.included?a.included+' · '+a.unit[x.id](x.value)+' · '+a.points+' '+x.points+'/100':a.excluded+': '+a.reason[x.reason];
-      add(li,el('b',null,a.name[x.id]),el('span','small',a.weight+' '+x.weight+' · '+state));
-      if(x.updated) li.append(el('span','small muted',s.collected+': '+when(x.updated)));
-      list.append(li);
+    used.forEach(x=>{
+      const li=el('li'),dl=el('dl','facts');
+      add(li,el('b',null,a.name[x.id]),el('span','small muted',a.desc[x.id]));
+      const row=(k,v)=>{dl.append(el('dt',null,k),el('dd',null,v));};
+      row(a.value,a.unit[x.id](x.value)); row(a.impact,a.impactOf(x.points));
+      if(x.updated) dl.append(el('dt',null,a.lastUpd),el('dd',null,when(x.updated)));
+      li.append(dl); list.append(li);
     });
-    add(p,list,el('p','small muted',a.incidents(r.incidents)));
-  } else p.append(el('p','muted',a.notYet));
+    p.append(list);
+    if(out.length) p.append(el('p','small muted',a.partial));
+    if(r.incidents>0) p.append(el('p','small',a.incidents(r.incidents)));
+  } else if(!r) p.append(el('p','muted',a.notYet));
   const d=el('details'); d.open=howOpen; d.addEventListener('toggle',()=>howOpen=d.open);
   d.append(el('summary',null,a.how));
   const ol=el('ol'); a.steps.forEach(x=>ol.append(el('li',null,x))); d.append(ol);
@@ -443,6 +482,11 @@ function assessmentDetails(){
       d.append(el('p',null,a.short[x.id]+' — '+parts.join(s.sep)));
     });
   }
+  if(out.length){
+    d.append(el('h3',null,a.excluded));
+    out.forEach(x=>d.append(el('p',null,a.name[x.id]+' — '+a.reason[x.reason])));
+  }
+  d.append(el('p','small muted',(r?a.incidents(r.incidents)+' ':'')+a.incidentsNote));
   p.append(d);
   return p;
 }
@@ -541,19 +585,107 @@ function targetPanel(){
   p.style.cssText='display:flex;flex-direction:column;gap:10px';
   return p;
 }
+/* ---------- History ---------- */
+const DAY=864e5,dayNum=d=>Math.floor(Date.parse(d+'T00:00:00Z')/DAY),dayStr=n=>new Date(n*DAY).toISOString().slice(0,10),todayUTC=()=>Math.floor(Date.now()/DAY);
+const HIST=[['exposed',{int:true}],['creds',{int:true}],['links',{int:true}],['attack_trend',{dec:3}],['attacks',{dec:4,unit:'%'}]];
+let patN=0;
+function histRows(id){
+  const out={},snaps=(H&&H.snapshots&&H.snapshots[id])||{};
+  for(const d in snaps){const x=snaps[d]; if(x&&typeof x.value==='number'&&isFinite(x.value)) out[d]={date:d,value:x.value,taken:x.taken||null,domains:has(x.domains)?x.domains:null,sectors:x.by_sector||null,migrated:x.state==='migrated'};}
+  // a history.json written before snapshots existed: read its older series so nothing already collected is lost
+  const old=(H&&H[id])||{};
+  if(id==='exposed') for(const d in old) if(!out[d]&&typeof old[d]==='number') out[d]={date:d,value:old[d],taken:null,domains:null,sectors:null,migrated:true};
+  const prev=(H&&H.series&&H.series[id])||{};   // Shodan totals kept by an earlier version
+  if(id==='exposed') for(const d in prev) if(!out[d]&&typeof prev[d]==='number') out[d]={date:d,value:prev[d],taken:null,domains:null,sectors:null,migrated:true};
+  if(id==='creds') for(const d in old) if(!out[d]&&Array.isArray(old[d])&&typeof old[d][0]==='number') out[d]={date:d,value:old[d][0],taken:null,domains:old[d][1],sectors:null,migrated:true};
+  return Object.keys(out).sort().map(d=>out[d]);
+}
+function histChart(host,rows,r,o){
+  host.replaceChildren();
+  const end=todayUTC(),start=end-r+1,s=t();
+  const W=Math.max(260,host.clientWidth||640),H_=210,pl=62,pr=12,pt=12,pb=26,sw=(W-pl-pr)/r;
+  const X=n=>pl+sw*(n-start+.5),byDay=new Map(rows.map(x=>[dayNum(x.date),x]));
+  const vals=rows.map(x=>x.value),mn=Math.min(...vals),mx=Math.max(...vals),pad=(mx-mn)*.15||Math.abs(mx)*.05||1;
+  let lo=Math.max(0,mn-pad),hi=mx+pad;
+  if(o.int){lo=Math.floor(lo); hi=lo+Math.max(4,Math.ceil((Math.ceil(hi)-lo)/4)*4);}
+  const Y=v=>pt+(H_-pt-pb)*(1-(v-lo)/(hi-lo||1));
+  // axis labels use as many decimals as the step needs, so two ticks never print the same number
+  const step=(hi-lo)/4,ad=o.dec?Math.min(6,Math.max(o.dec,Math.ceil(-Math.log10(step||1)))):0;
+  const axis=v=>o.dec?Number(v).toFixed(ad)+(o.unit||''):num(Math.round(v)),fmt=v=>o.dec?Number(v).toFixed(o.dec)+(o.unit||''):num(Math.round(v));
+  const svg=mk('svg',{viewBox:`0 0 ${W} ${H_}`,height:H_,role:'img','aria-label':o.label});
+  const pid='hatch'+(++patN),defs=mk('defs',{}),pat=mk('pattern',{id:pid,width:6,height:6,patternUnits:'userSpaceOnUse',patternTransform:'rotate(45)'});
+  pat.append(mk('line',{x1:0,y1:0,x2:0,y2:6,stroke:'var(--ink-2)','stroke-opacity':.4,'stroke-width':1.2})); defs.append(pat); svg.append(defs);
+  for(let n=start;n<=end;n++) if(!byDay.has(n)) svg.append(mk('rect',{x:pl+sw*(n-start),y:pt,width:sw+.6,height:H_-pt-pb,fill:`url(#${pid})`}));
+  for(let k=0;k<=4;k++){
+    const v=lo+(hi-lo)*k/4;
+    svg.append(mk('line',{x1:pl,x2:W-pr,y1:Y(v),y2:Y(v),stroke:'var(--line)'}));
+    const tt=mk('text',{x:pl-6,y:Y(v)+4,'text-anchor':'end','font-size':11,fill:'var(--ink-2)'}); tt.textContent=axis(v); svg.append(tt);
+  }
+  [[start,'start'],[start+Math.floor((r-1)/2),'middle'],[end,'end']].forEach(([n,a])=>{
+    const tt=mk('text',{x:a==='start'?pl:a==='end'?W-pr:X(n),y:H_-6,'text-anchor':a,'font-size':11,fill:'var(--ink-2)'}); tt.textContent=dayStr(n).slice(5); svg.append(tt);
+  });
+  // consecutive days are joined; a missing day breaks the line
+  let seg=[],segs=[seg];
+  rows.forEach((x,i)=>{const n=dayNum(x.date); if(i&&n-dayNum(rows[i-1].date)>1||i&&x.domains!==rows[i-1].domains){seg=[]; segs.push(seg);} seg.push([X(n),Y(x.value)]);});
+  segs.forEach(sg=>{if(sg.length>1) svg.append(mk('path',{d:sg.map((p,i)=>(i?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1)).join(' '),fill:'none',stroke:'var(--accent)','stroke-width':2,'stroke-linejoin':'round'}));});
+  rows.forEach(x=>svg.append(mk('circle',{cx:X(dayNum(x.date)),cy:Y(x.value),r:r>30?2.4:3.6,fill:'var(--accent)',stroke:'var(--surface)','stroke-width':1.5})));
+  const guide=mk('line',{y1:pt,y2:H_-pb,stroke:'var(--ink-2)','stroke-dasharray':'3 3'}); guide.style.display='none';
+  const dot=mk('circle',{r:5.5,fill:'var(--accent)',stroke:'var(--surface)','stroke-width':2}); dot.style.display='none';
+  svg.append(guide,dot);
+  const tip=el('div','tip'); tip.hidden=true; add(host,svg,tip);
+  const move=ev=>{
+    const b=svg.getBoundingClientRect(),x=(ev.clientX-b.left)/b.width*W,n=Math.max(start,Math.min(end,start+Math.floor((x-pl)/sw))),row=byDay.get(n);
+    guide.setAttribute('x1',X(n)); guide.setAttribute('x2',X(n)); guide.style.display='';
+    tip.hidden=false; tip.style.left=Math.max(80,Math.min(b.width-80,X(n)))+'px';
+    if(row){dot.setAttribute('cx',X(n)); dot.setAttribute('cy',Y(row.value)); dot.style.display='';
+      tip.textContent=row.date+' · '+fmt(row.value)+(has(row.domains)?' · '+s.hDom.replace('{d}',row.domains):'')+(row.taken?' · '+when(row.taken):''); tip.style.top=Y(row.value)+'px';}
+    else{dot.style.display='none'; tip.textContent=dayStr(n)+' · '+(o.fails[dayStr(n)]?s.hFail:s.hGap); tip.style.top=(pt+16)+'px';}
+  };
+  const off=()=>{tip.hidden=true; guide.style.display='none'; dot.style.display='none';};
+  svg.addEventListener('pointermove',move); svg.addEventListener('pointerdown',move); svg.addEventListener('pointerleave',off);
+}
+function histTable(id,rows,o){
+  const s=t(),sec=l=>L==='ar'?(s.secName[l.en]||tx(l)):tx(l);
+  const names=[]; rows.forEach(x=>(x.sectors||[]).forEach(i=>{const k=sec(i.label); if(!names.includes(k)) names.push(k);}));
+  const tb=el('table','tbl'),hr=el('tr'); [s.hDate,s.hVal,...names,s.hAt].forEach(h=>hr.append(el('th',null,h))); tb.append(add(el('thead'),hr));
+  const body=el('tbody');
+  rows.slice().reverse().forEach(x=>{
+    const tr=el('tr'); tr.append(el('td',null,x.date),el('td',null,o.dec?x.value.toFixed(o.dec)+(o.unit||''):num(x.value)));
+    const m=new Map((x.sectors||[]).map(i=>[sec(i.label),i.value])); names.forEach(k=>tr.append(el('td',null,m.has(k)?num(m.get(k)):'—')));
+    tr.append(el('td',null,x.taken?when(x.taken):s.hMig)); body.append(tr);
+  });
+  tb.append(body); return add(el('div','tblwrap'),tb);
+}
+function histPanel(id,o){
+  const s=t(),m=metric(id),p=el('div','panel'),title=(s.m[id]||[id])[0];
+  add(p,el('h3',null,title));
+  const all=histRows(id),end=todayUTC(),start=end-hrange+1;
+  const win=all.filter(x=>{const n=dayNum(x.date); return n>=start&&n<=end;}),rows=win,avail=all.length,fails=(H&&H.failures&&H.failures[id])||{};
+  if(!all.length) p.append(el('p','muted',H===null&&HERR?s.hNoFile:s.hNoSnap));
+  else if(!rows.length) p.append(el('p','muted',s.hOutside.replace('{d}',all[all.length-1].date)));
+  else{
+    const host=el('div','chart'); p.append(host);
+    const o2={...o,label:title,fails}; charts.push(()=>histChart(host,rows,hrange,o2));
+    const cap=el('p','muted small',s.hDays.replace('{n}',rows.length).replace('{r}',hrange));
+    if(rows.length<hrange){const g=el('span'); add(g,el('span','sw'),document.createTextNode(s.hGap)); cap.append(document.createTextNode(' '),g);}
+    p.append(cap);
+    if(avail<7) p.append(el('p','note',s.hStart));
+    p.append(el('p','muted small',s.hTotalDays.replace('{n}',avail)));
+    if(new Set(rows.map(x=>x.domains)).size>1) p.append(el('p','note',s.hMixed));
+  }
+  const lf=Object.keys(fails).sort().pop();
+  if(lf&&(!all.length||lf>all[all.length-1].date)) p.append(el('p','note',s.hFail+': '+lf));
+  if(all.length&&all[all.length-1].taken) p.append(el('p','muted small',s.hLast+': '+when(all[all.length-1].taken)));
+  p.append(el('p','muted small',s.hn[id]));
+  if(rows.length){const d=el('details'); d.append(el('summary',null,s.hTable),histTable(id,rows,o)); p.append(d);}
+  p.append(foot(m,m&&m.value,m&&m.source));
+  return p;
+}
 function historyPanel(){
-  const s=t(),p=el('div','panel');
-  add(p,add(el('div','head'),el('span'),toggle([['exposed',s.hExposed],['creds',s.hCreds]],hist,v=>hist=v)));
-  const series=(H&&H[hist])||{};
-  let rows=Object.keys(series).sort().map(d=>({date:d,raw:series[d]}));
-  let note='';
-  if(hist==='creds'&&rows.length){
-    const n=rows[rows.length-1].raw[1]; rows=rows.filter(r=>r.raw[1]===n).map(r=>({date:r.date,value:r.raw[0]})); note=s.hSame;
-  } else rows=rows.map(r=>({date:r.date,value:r.raw}));
-  rows=rows.filter(r=>typeof r.value==='number');
-  if(rows.length<2) p.append(el('p','muted',s.hNone));
-  else{const host=el('div','chart'); p.append(host); charts.push(()=>lineChart(host,rows,hist==='creds'?s.hCreds:s.hExposed,false)); if(note) p.append(el('p','muted small',note));}
-  return section(s.history,p);
+  const s=t(),head=el('div','head');
+  head.append(el('span'),toggle([[7,'7 '+s.daysFew],[30,'30 '+s.days],[90,'90 '+s.days]],hrange,v=>hrange=v));
+  const g=el('div','two'); HIST.forEach(([id,o])=>g.append(histPanel(id,o)));
+  return section(s.history,el('p','note',s.hIntro),head,g);
 }
 function techSection(){
   const s=t(),wrap=section(s.tech,el('p','note',s.techNote));
@@ -680,7 +812,7 @@ $('form').addEventListener('submit',e=>{
 render();
 const load=u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok) throw 0; return r.json();});
 load('data.json').then(j=>{D=norm(j); render();}).catch(()=>{const e=$('error'); e.hidden=false; e.textContent=t().fail;});
-load('history.json').then(j=>{H=j; if(D) render();}).catch(()=>{});   // optional: history charts stay empty without it
+load('history.json').then(j=>{H=j; if(D) render();}).catch(()=>{HERR=true; if(D) render();});   // optional: the history charts say so if the file is missing
 </script>
 </body>
 </html>
