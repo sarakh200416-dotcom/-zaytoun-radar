@@ -2296,8 +2296,9 @@
   "updated": "2026-12-17T08:43:26+00:00"
  },
  "shodan_status": {
-  "state": "ok",
-  "updated": "2026-12-17T08:43:26+00:00"
+  "state": "failed",
+  "error": "401",
+  "updated": "2026-12-17T08:58:50+00:00"
  },
  "hudsonrock": {
   "domains": [

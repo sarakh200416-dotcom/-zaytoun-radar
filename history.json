@@ -87,7 +87,10 @@
   }
  },
  "exposed": {
-  "2026-12-14": 164956
+  "2026-12-14": 164956,
+  "2026-12-06": 155306,
+  "2026-12-08": 156297,
+  "2026-12-13": 163839
  },
  "creds": {
   "2026-12-14": [
@@ -97,5 +100,78 @@
  },
  "risky": {
   "2026-12-14": 1720
- }
+ },
+ "snapshots": {
+  "attack_trend": {
+   "2026-12-17": {
+    "value": 0.828,
+    "source": "Cloudflare Radar",
+    "taken": "2026-12-17T08:58:47+00:00",
+    "source_updated": "2026-12-17T08:58:47+00:00",
+    "state": "fresh"
+   }
+  },
+  "attacks": {
+   "2026-12-17": {
+    "value": 0.015928,
+    "source": "Cloudflare Radar",
+    "taken": "2026-12-17T08:58:50+00:00",
+    "source_updated": "2026-12-17T08:58:50+00:00",
+    "state": "fresh"
+   }
+  },
+  "exposed": {
+   "2026-12-06": {
+    "value": 155306,
+    "source": "Shodan",
+    "taken": null,
+    "source_updated": null,
+    "state": "migrated"
+   },
+   "2026-12-08": {
+    "value": 156297,
+    "source": "Shodan",
+    "taken": null,
+    "source_updated": null,
+    "state": "migrated"
+   },
+   "2026-12-13": {
+    "value": 163839,
+    "source": "Shodan",
+    "taken": null,
+    "source_updated": null,
+    "state": "migrated"
+   },
+   "2026-12-14": {
+    "value": 164956,
+    "source": "Shodan",
+    "taken": null,
+    "source_updated": null,
+    "state": "migrated"
+   }
+  },
+  "creds": {
+   "2026-12-14": {
+    "value": 64828,
+    "domains": 159,
+    "source": "Hudson Rock",
+    "taken": null,
+    "source_updated": null,
+    "state": "migrated"
+   }
+  }
+ },
+ "failures": {
+  "links": {
+   "2026-12-17": "2026-12-17T08:58:50+00:00"
+  },
+  "exposed": {
+   "2026-12-17": "2026-12-17T08:58:50+00:00"
+  },
+  "creds": {
+   "2026-12-17": "2026-12-17T09:38:21+00:00"
+  }
+ },
+ "version": 2,
+ "note": "snapshots: one per indicator per day (UTC date of collection), written only after the source succeeded. The keys exposed, risky and creds are the older series, kept as they were."
 }
