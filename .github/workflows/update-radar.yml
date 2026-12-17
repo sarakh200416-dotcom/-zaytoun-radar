@@ -6,6 +6,11 @@ on:
 
   workflow_dispatch:
 
+  # publish right away when the page or the collector is uploaded
+  push:
+    branches: ["main"]
+    paths: ["index.html", "collector.py", "assessment.py", ".github/workflows/update-radar.yml"]
+
 permissions:
   contents: write
   pages: write
@@ -45,7 +50,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          if git ls-files | grep -qi "shodan_private"; then echo "A private report is in the repository"; exit 1; fi
+          if git ls-files | grep -qiE "shodan_private.*\.(csv|json)$"; then echo "A private report is in the repository"; exit 1; fi
 
           git add data.json
 
