@@ -1,15 +1,15 @@
 {
  "shodan": {
-  "total": 167671,
+  "total": 168527,
   "domain": [
    {
     "name": "gemzo.net",
-    "count": 17855,
+    "count": 17933,
     "sector": null
    },
    {
     "name": "mada.ps",
-    "count": 8584,
+    "count": 8604,
     "sector": null
    },
    {
@@ -19,32 +19,32 @@
    },
    {
     "name": "zone.ps",
-    "count": 1199,
+    "count": 1202,
     "sector": null
    },
    {
     "name": "astra.ps",
-    "count": 687,
+    "count": 690,
     "sector": null
    },
    {
     "name": "furrera.ps",
-    "count": 609,
+    "count": 617,
     "sector": null
    },
    {
     "name": "i-net.ps",
-    "count": 590,
+    "count": 591,
     "sector": null
    },
    {
     "name": "coolnet.ps",
-    "count": 281,
+    "count": 289,
     "sector": null
    },
    {
     "name": "fbcdn.net",
-    "count": 276,
+    "count": 271,
     "sector": null
    },
    {
@@ -53,13 +53,13 @@
     "sector": null
    },
    {
-    "name": "akamai.net",
-    "count": 176,
+    "name": "hadara.ps",
+    "count": 173,
     "sector": null
    },
    {
-    "name": "hadara.ps",
-    "count": 173,
+    "name": "akamai.net",
+    "count": 170,
     "sector": null
    },
    {
@@ -69,22 +69,22 @@
    },
    {
     "name": "googleusercontent.com",
-    "count": 68,
+    "count": 64,
     "sector": null
    },
    {
     "name": "xn--ngstr-lra8j.com",
-    "count": 68,
+    "count": 64,
     "sector": null
    },
    {
     "name": "ytimg.com",
-    "count": 68,
+    "count": 64,
     "sector": null
    },
    {
     "name": "rawabi.ps",
-    "count": 42,
+    "count": 43,
     "sector": null
    },
    {
@@ -98,62 +98,62 @@
     "sector": "education"
    },
    {
-    "name": "whatsapp.net",
-    "count": 32,
-    "sector": null
-   },
-   {
     "name": "asaltech.com",
     "count": 31,
     "sector": null
    },
    {
     "name": "cdn77.com",
-    "count": 30,
+    "count": 29,
     "sector": null
    },
    {
     "name": "comptoir.fr",
-    "count": 30,
+    "count": 29,
     "sector": null
    },
    {
     "name": "ctnsnet.com",
-    "count": 30,
+    "count": 29,
     "sector": null
    },
    {
     "name": "drakecasino.eu",
-    "count": 30,
+    "count": 29,
     "sector": null
    },
    {
     "name": "gossipslots.eu",
-    "count": 30,
+    "count": 29,
     "sector": null
    },
    {
     "name": "lingeriestyling.com",
-    "count": 30,
+    "count": 29,
     "sector": null
    },
    {
     "name": "ometria.com",
-    "count": 30,
+    "count": 29,
     "sector": null
    },
    {
     "name": "pastest.com",
-    "count": 30,
-    "sector": null
-   },
-   {
-    "name": "universidadedoingles.com.br",
     "count": 29,
     "sector": null
    },
    {
     "name": "coolzone.ps",
+    "count": 28,
+    "sector": null
+   },
+   {
+    "name": "universidadedoingles.com.br",
+    "count": 28,
+    "sector": null
+   },
+   {
+    "name": "whatsapp.net",
     "count": 28,
     "sector": null
    },
@@ -164,6 +164,11 @@
    },
    {
     "name": "pma.ps",
+    "count": 27,
+    "sector": null
+   },
+   {
+    "name": "massar.com",
     "count": 26,
     "sector": null
    },
@@ -173,7 +178,12 @@
     "sector": null
    },
    {
-    "name": "massar.com",
+    "name": "hdvision.agency",
+    "count": 25,
+    "sector": null
+   },
+   {
+    "name": "hdvision.ps",
     "count": 25,
     "sector": null
    },
@@ -198,18 +208,13 @@
     "sector": "government"
    },
    {
-    "name": "hdvision.agency",
-    "count": 24,
-    "sector": null
-   },
-   {
-    "name": "hdvision.ps",
-    "count": 24,
-    "sector": null
-   },
-   {
     "name": "islamicbank.ps",
     "count": 24,
+    "sector": null
+   },
+   {
+    "name": "basma.ps",
+    "count": 22,
     "sector": null
    },
    {
@@ -228,8 +233,8 @@
     "sector": null
    },
    {
-    "name": "basma.ps",
-    "count": 21,
+    "name": "pttc.org.ps",
+    "count": 22,
     "sector": null
    },
    {
@@ -238,7 +243,7 @@
     "sector": null
    },
    {
-    "name": "pttc.org.ps",
+    "name": "pttc.com.ps",
     "count": 21,
     "sector": null
    },
@@ -249,11 +254,6 @@
    },
    {
     "name": "itgsoftware.com",
-    "count": 20,
-    "sector": null
-   },
-   {
-    "name": "pttc.com.ps",
     "count": 20,
     "sector": null
    },
@@ -283,17 +283,17 @@
     "sector": null
    },
    {
+    "name": "palgaz.ps",
+    "count": 19,
+    "sector": null
+   },
+   {
     "name": "bethlehem.edu",
     "count": 18,
     "sector": null
    },
    {
     "name": "ilike.ps",
-    "count": 18,
-    "sector": null
-   },
-   {
-    "name": "palgaz.ps",
     "count": 18,
     "sector": null
    },
@@ -343,6 +343,16 @@
     "sector": null
    },
    {
+    "name": "mcenter.info",
+    "count": 16,
+    "sector": null
+   },
+   {
+    "name": "basharmasri.com",
+    "count": 15,
+    "sector": null
+   },
+   {
     "name": "bit.ps",
     "count": 15,
     "sector": null
@@ -363,11 +373,6 @@
     "sector": null
    },
    {
-    "name": "mcenter.info",
-    "count": 15,
-    "sector": null
-   },
-   {
     "name": "paltel.ps",
     "count": 15,
     "sector": null
@@ -380,11 +385,6 @@
    {
     "name": "siraj.ps",
     "count": 15,
-    "sector": null
-   },
-   {
-    "name": "basharmasri.com",
-    "count": 14,
     "sector": null
    },
    {
@@ -413,6 +413,11 @@
     "sector": null
    },
    {
+    "name": "paypo.ps",
+    "count": 14,
+    "sector": null
+   },
+   {
     "name": "sets.ps",
     "count": 14,
     "sector": null
@@ -433,7 +438,7 @@
     "sector": null
    },
    {
-    "name": "paypo.ps",
+    "name": "unitedco.ps",
     "count": 13,
     "sector": null
    },
@@ -473,11 +478,6 @@
     "sector": null
    },
    {
-    "name": "lastingbeasts.net",
-    "count": 12,
-    "sector": null
-   },
-   {
     "name": "mne.gov.ps",
     "count": 12,
     "sector": "government"
@@ -493,12 +493,17 @@
     "sector": null
    },
    {
-    "name": "unitedco.ps",
-    "count": 12,
+    "name": "bisan.com",
+    "count": 11,
     "sector": null
    },
    {
-    "name": "bisan.com",
+    "name": "famvision.ps",
+    "count": 11,
+    "sector": null
+   },
+   {
+    "name": "herbawi.com",
     "count": 11,
     "sector": null
    },
@@ -513,7 +518,17 @@
     "sector": null
    },
    {
+    "name": "lastingbeasts.net",
+    "count": 11,
+    "sector": null
+   },
+   {
     "name": "mepharma.ps",
+    "count": 11,
+    "sector": null
+   },
+   {
+    "name": "motahidaex.ps",
     "count": 11,
     "sector": null
    },
@@ -553,6 +568,11 @@
     "sector": null
    },
    {
+    "name": "qatra.ps",
+    "count": 11,
+    "sector": null
+   },
+   {
     "name": "alami.net",
     "count": 10,
     "sector": null
@@ -563,17 +583,12 @@
     "sector": null
    },
    {
-    "name": "famvision.ps",
+    "name": "ealb.ps",
     "count": 10,
     "sector": null
    },
    {
     "name": "farouk.ps",
-    "count": 10,
-    "sector": null
-   },
-   {
-    "name": "herbawi.com",
     "count": 10,
     "sector": null
    },
@@ -593,17 +608,7 @@
     "sector": null
    },
    {
-    "name": "motahidaex.ps",
-    "count": 10,
-    "sector": null
-   },
-   {
     "name": "palclean.ps",
-    "count": 10,
-    "sector": null
-   },
-   {
-    "name": "qatra.ps",
     "count": 10,
     "sector": null
    },
@@ -634,11 +639,6 @@
    },
    {
     "name": "dwrc.org",
-    "count": 9,
-    "sector": null
-   },
-   {
-    "name": "ealb.ps",
     "count": 9,
     "sector": null
    },
@@ -689,11 +689,6 @@
    },
    {
     "name": "tplinkwifi.net",
-    "count": 9,
-    "sector": null
-   },
-   {
-    "name": "zaytona.net",
     "count": 9,
     "sector": null
    },
@@ -753,11 +748,6 @@
     "sector": null
    },
    {
-    "name": "etasolutions.ps",
-    "count": 8,
-    "sector": null
-   },
-   {
     "name": "halaltechnology.com",
     "count": 8,
     "sector": null
@@ -813,6 +803,11 @@
     "sector": null
    },
    {
+    "name": "ooredoo.ps",
+    "count": 8,
+    "sector": null
+   },
+   {
     "name": "orphans.ps",
     "count": 8,
     "sector": null
@@ -858,6 +853,11 @@
     "sector": null
    },
    {
+    "name": "solutions.ps",
+    "count": 8,
+    "sector": null
+   },
+   {
     "name": "talithakumi.ps",
     "count": 8,
     "sector": null
@@ -868,7 +868,7 @@
     "sector": null
    },
    {
-    "name": "wassel.ps",
+    "name": "zaytona.net",
     "count": 8,
     "sector": null
    },
@@ -948,6 +948,11 @@
     "sector": null
    },
    {
+    "name": "etasolutions.ps",
+    "count": 7,
+    "sector": null
+   },
+   {
     "name": "firstoption.ps",
     "count": 7,
     "sector": null
@@ -996,101 +1001,96 @@
     "name": "marseel.co",
     "count": 7,
     "sector": null
-   },
-   {
-    "name": "masarat.ps",
-    "count": 7,
-    "sector": null
    }
   ],
   "port": [
    {
     "name": "7547",
-    "count": 28968
+    "count": 29536
    },
    {
     "name": "123",
-    "count": 16522
+    "count": 16540
    },
    {
     "name": "443",
-    "count": 16255
+    "count": 16265
    },
    {
     "name": "80",
-    "count": 15681
+    "count": 15699
    },
    {
     "name": "161",
-    "count": 14507
+    "count": 14558
    },
    {
     "name": "22",
-    "count": 8135
-   },
-   {
-    "name": "2000",
-    "count": 4020
+    "count": 8197
    },
    {
     "name": "8080",
-    "count": 4011
+    "count": 4040
+   },
+   {
+    "name": "2000",
+    "count": 4038
    },
    {
     "name": "554",
-    "count": 3892
+    "count": 3879
    },
    {
     "name": "53",
-    "count": 3769
+    "count": 3787
    },
    {
     "name": "541",
-    "count": 3181
+    "count": 3185
    },
    {
     "name": "30005",
-    "count": 3024
+    "count": 3035
    },
    {
     "name": "8999",
-    "count": 2374
+    "count": 2390
    },
    {
     "name": "8291",
-    "count": 2299
+    "count": 2323
    },
    {
     "name": "179",
-    "count": 1838
+    "count": 1841
    },
    {
     "name": "1701",
-    "count": 1525
+    "count": 1532
    },
    {
     "name": "8728",
-    "count": 1262
+    "count": 1273
    },
    {
     "name": "4500",
-    "count": 1233
+    "count": 1238
    },
    {
     "name": "500",
-    "count": 1194
+    "count": 1201
    },
    {
     "name": "8089",
-    "count": 1044
+    "count": 1049
    },
    {
     "name": "1024",
-    "count": 1042
+    "count": 1048
    },
    {
     "name": "1723",
-    "count": 931
+    "count": 935
    },
    {
     "name": "10443",
@@ -1098,65 +1098,65 @@
    },
    {
     "name": "21",
-    "count": 791
+    "count": 804
    },
    {
     "name": "8082",
-    "count": 772
+    "count": 728
    },
    {
     "name": "8443",
-    "count": 705
+    "count": 699
+   },
+   {
+    "name": "3702",
+    "count": 543
    },
    {
     "name": "81",
     "count": 536
    },
    {
-    "name": "3702",
-    "count": 536
-   },
-   {
     "name": "82",
-    "count": 519
+    "count": 520
    },
    {
     "name": "8081",
-    "count": 489
+    "count": 485
    }
   ],
   "org": [
    {
     "name": "Palestine Telecommunications Company (PALTEL)",
-    "count": 80607
+    "count": 80952
    },
    {
     "name": "Gemzo information technology Private Joint-Stock company",
-    "count": 15285
+    "count": 15356
    },
    {
     "name": "GlobalCom Telecommunications PLC",
-    "count": 7018
-   },
-   {
-    "name": "Coolnet New Communication Provider",
-    "count": 5704
+    "count": 7052
    },
    {
     "name": "BNET-NETWORK",
-    "count": 5679
+    "count": 5788
+   },
+   {
+    "name": "Coolnet New Communication Provider",
+    "count": 5758
    },
    {
     "name": "Mada Al-Arab General Services Company",
-    "count": 4502
+    "count": 4529
    },
    {
     "name": "Hadara BSA 2013 3/4",
-    "count": 3956
+    "count": 3955
    },
    {
     "name": "BSA Block",
-    "count": 3373
+    "count": 3379
    },
    {
     "name": "PALTEL",
@@ -1164,39 +1164,39 @@
    },
    {
     "name": "Internet Rimon",
-    "count": 2266
+    "count": 2251
    },
    {
     "name": "Hadara-HS1",
-    "count": 1828
+    "count": 1865
    },
    {
     "name": "Hamada Net Information Technology Services LLC",
-    "count": 1600
+    "count": 1621
    },
    {
     "name": "Zone Technologies",
-    "count": 1593
+    "count": 1597
    },
    {
     "name": "zaytona AL Zaytona Company For Communication Ltd.",
-    "count": 1577
+    "count": 1575
    },
    {
     "name": "inetsolutionsps iNET Solutions for computer Co.",
-    "count": 1388
+    "count": 1391
    },
    {
     "name": "Mada-Network- BSA - s1",
-    "count": 1344
+    "count": 1347
    },
    {
     "name": "Together Communication LTD",
-    "count": 1243
+    "count": 1251
    },
    {
     "name": "Hadara Technologies Private Shareholding Company",
-    "count": 1131
+    "count": 1139
    },
    {
     "name": "Andrey Voskresenskiy",
@@ -1204,23 +1204,23 @@
    },
    {
     "name": "Mada-Network- BSA - Range3",
-    "count": 837
+    "count": 833
    },
    {
     "name": "VTELJO VTEL HOLDINGS LIMITED/JORDAN CO.",
-    "count": 834
+    "count": 828
    },
    {
     "name": "Hadara BSA 2013 expansion 2/4",
-    "count": 779
+    "count": 771
    },
    {
     "name": "BCI Telecommunication & Advanced Technology Company",
-    "count": 741
+    "count": 749
    },
    {
     "name": "RA_AV_FLEX_POOL2",
-    "count": 708
+    "count": 730
    },
    {
     "name": "Segment-Icarus",
@@ -1228,69 +1228,69 @@
    },
    {
     "name": "Mada-Network- BSA - s4",
-    "count": 692
-   },
-   {
-    "name": "Palestine Polytechnic University (PPU)",
-    "count": 608
-   },
-   {
-    "name": "EVEO S.A.",
-    "count": 602
+    "count": 690
    },
    {
     "name": "Hadara Gaza BSA 2nd subnet",
-    "count": 599
+    "count": 608
+   },
+   {
+    "name": "Palestine Polytechnic University (PPU)",
+    "count": 605
+   },
+   {
+    "name": "EVEO S.A.",
+    "count": 600
    },
    {
     "name": "ZONE Technologies Ltd",
-    "count": 575
+    "count": 576
    }
   ],
   "city": [
    {
     "name": "Nablus",
-    "count": 99398
+    "count": 99866
    },
    {
     "name": "Ramallah",
-    "count": 30666
+    "count": 30810
    },
    {
     "name": "Hebron",
-    "count": 11030
+    "count": 11093
    },
    {
     "name": "Gaza",
-    "count": 5905
+    "count": 5941
    },
    {
     "name": "Janīn",
-    "count": 5120
+    "count": 5204
    },
    {
     "name": "Al Jiftlik",
-    "count": 2480
+    "count": 2487
    },
    {
     "name": "Khān Yūnis",
-    "count": 2355
+    "count": 2387
    },
    {
     "name": "Ma‘ale Adummim",
-    "count": 1653
+    "count": 1665
    },
    {
     "name": "Kafr ad Dīk",
-    "count": 1172
+    "count": 1165
    },
    {
     "name": "Būrīn",
-    "count": 1103
+    "count": 1095
    },
    {
     "name": "Surdā",
-    "count": 717
+    "count": 721
    },
    {
     "name": "Al Bīrah",
@@ -1298,19 +1298,19 @@
    },
    {
     "name": "An Nabī Şāliḩ",
-    "count": 353
+    "count": 352
    },
    {
     "name": "As Sāwiyah",
-    "count": 304
+    "count": 307
    },
    {
     "name": "Salfīt",
-    "count": 294
+    "count": 296
    },
    {
     "name": "Rafaḩ",
-    "count": 286
+    "count": 288
    },
    {
     "name": "Ganei Modi'in",
@@ -1318,11 +1318,11 @@
    },
    {
     "name": "‘Ajjūl",
-    "count": 255
+    "count": 254
    },
    {
     "name": "Ţūlkarm",
-    "count": 249
+    "count": 253
    },
    {
     "name": "Al Karmil",
@@ -1334,7 +1334,7 @@
    },
    {
     "name": "Jabālyā",
-    "count": 174
+    "count": 175
    },
    {
     "name": "Kafr Mālik",
@@ -1346,7 +1346,7 @@
    },
    {
     "name": "An Nabī Mūsá",
-    "count": 161
+    "count": 163
    },
    {
     "name": "Bayt Jālā",
@@ -1354,11 +1354,11 @@
    },
    {
     "name": "Bethlehem",
-    "count": 123
+    "count": 124
    },
    {
     "name": "Qalqīlyah",
-    "count": 118
+    "count": 119
    },
    {
     "name": "Abū Dīs",
@@ -1372,83 +1372,83 @@
   "product": [
    {
     "name": "TR-069 Connection Request Server",
-    "count": 19774
+    "count": 20098
    },
    {
     "name": "ntpd",
-    "count": 16522
+    "count": 16540
    },
    {
     "name": "lighttpd",
-    "count": 16246
+    "count": 16308
    },
    {
     "name": "ciscoSystems",
-    "count": 4846
+    "count": 5087
    },
    {
     "name": "MikroTik",
-    "count": 3960
+    "count": 4105
    },
    {
     "name": "MikroTik bandwidth-test server",
-    "count": 3718
+    "count": 3736
    },
    {
     "name": "nginx",
-    "count": 2671
+    "count": 2682
    },
    {
     "name": "Microsoft IIS httpd",
-    "count": 2295
+    "count": 2287
    },
    {
     "name": "Hikvision IP Camera",
-    "count": 2088
+    "count": 2094
    },
    {
     "name": "Apache httpd",
-    "count": 1900
+    "count": 1911
    },
    {
     "name": "Fortinet FortiGate",
-    "count": 1828
+    "count": 1829
    },
    {
     "name": "MikroTik Winbox",
-    "count": 1719
+    "count": 1736
    },
    {
     "name": "Huawei Home Gateway TR-069",
-    "count": 1311
+    "count": 1332
    },
    {
     "name": "OpenSSH",
-    "count": 1115
+    "count": 1117
    },
    {
     "name": "PPTP",
-    "count": 920
+    "count": 924
    },
    {
     "name": "MikroTik RouterOS",
-    "count": 861
+    "count": 863
    },
    {
     "name": "dnsmasq",
-    "count": 808
+    "count": 816
    },
    {
     "name": "gSOAP soap",
-    "count": 772
+    "count": 736
    },
    {
     "name": "L2TP",
-    "count": 668
+    "count": 673
    },
    {
     "name": "MikroTik RouterOS API Service",
-    "count": 645
+    "count": 644
    },
    {
     "name": "GoAhead Embedded Web Server",
@@ -1456,39 +1456,39 @@
    },
    {
     "name": "MikroTik router ftpd",
-    "count": 483
+    "count": 493
    },
    {
     "name": "AkamaiGHost",
-    "count": 352
-   },
-   {
-    "name": "Boa Web Server",
-    "count": 331
-   },
-   {
-    "name": "Dropbear sshd",
-    "count": 323
+    "count": 347
    },
    {
     "name": "Ubiquiti AirRouter",
-    "count": 321
+    "count": 326
+   },
+   {
+    "name": "Boa Web Server",
+    "count": 325
+   },
+   {
+    "name": "Dropbear sshd",
+    "count": 324
    },
    {
     "name": "OpenResty",
-    "count": 276
-   },
-   {
-    "name": "Dahua-based DVR",
-    "count": 248
+    "count": 270
    },
    {
     "name": "Remote Desktop Protocol",
-    "count": 247
+    "count": 251
+   },
+   {
+    "name": "Dahua-based DVR",
+    "count": 245
    },
    {
     "name": "ISC BIND",
-    "count": 198
+    "count": 202
    }
   ],
   "listed": [
@@ -1580,7 +1580,7 @@
    {
     "name": "birzeit.edu",
     "sector": "education",
-    "count": 16
+    "count": 15
    },
    {
     "name": "ca.gov.ps",
@@ -2005,7 +2005,7 @@
    {
     "name": "najah.edu",
     "sector": "education",
-    "count": 47
+    "count": 46
    },
    {
     "name": "ncst.edu.ps",
@@ -2293,11 +2293,11 @@
     "count": 1
    }
   ],
-  "updated": "2026-12-16T12:15:03+00:00"
+  "updated": "2026-12-17T08:43:26+00:00"
  },
  "shodan_status": {
   "state": "ok",
-  "updated": "2026-12-16T12:15:03+00:00"
+  "updated": "2026-12-17T08:43:26+00:00"
  },
  "hudsonrock": {
   "domains": [
@@ -3060,8 +3060,8 @@
    {
     "domain": "rawdat-elzuhur.edu.ps",
     "sector": "education",
-    "employees": null,
-    "users": null
+    "employees": 0,
+    "users": 0
    },
    {
     "domain": "rb.gov.ps",
@@ -3198,8 +3198,8 @@
    {
     "domain": "up.edu.ps",
     "sector": "education",
-    "employees": null,
-    "users": null
+    "employees": 6,
+    "users": 1213
    },
    {
     "domain": "vconf.gov.ps",
@@ -3216,8 +3216,8 @@
    {
     "domain": "wosta.edu.ps",
     "sector": "education",
-    "employees": null,
-    "users": null
+    "employees": 0,
+    "users": 0
    },
    {
     "domain": "ws.gov.ps",
@@ -3252,8 +3252,8 @@
    {
     "domain": "ziad.gov.ps",
     "sector": "government",
-    "employees": null,
-    "users": null
+    "employees": 0,
+    "users": 0
    },
    {
     "domain": "zust.edu.ps",
@@ -3262,6 +3262,6 @@
     "users": 41
    }
   ],
-  "updated": "2026-12-16T12:25:44+00:00"
+  "updated": "2026-12-17T08:47:10+00:00"
  }
 }
