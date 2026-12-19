@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updated": "2026-12-19T16:47:32+00:00",
+ "updated": "2026-12-19T21:02:22+00:00",
  "threat_level": null,
  "metrics": [
   {
@@ -60,7 +60,7 @@
     "en": "Average attack activity from Palestinian networks, last 7 days (Cloudflare relative value, 1 = busiest day in 30 days)"
    },
    "source": "Cloudflare Radar",
-   "updated": "2026-12-19T16:47:18+00:00",
+   "updated": "2026-12-19T21:02:15+00:00",
    "stale": false
   },
   {
@@ -73,14 +73,14 @@
     "en": "Palestine's share of worldwide web attacks on Cloudflare sites, 7 days (rank 59 of 200)"
    },
    "source": "Cloudflare Radar",
-   "updated": "2026-12-19T16:47:31+00:00",
+   "updated": "2026-12-19T21:02:21+00:00",
    "stale": false
   }
  ],
  "trend": {
   "label": {
-   "ar": "قيم يومية نسبية من Cloudflare (1 = أكثر الأيام نشاطًا في الفترة). هي ليست أعداد هجمات. الأيام بتوقيت UTC. تخص الهجمات الصادرة من الشبكات الفلسطينية، لا الهجمات على مواقع فلسطينية. ترتيب فلسطين كمصدر للهجمات: 97 من 200 دولة.",
-   "en": "Daily values from Cloudflare, relative to the busiest day in the period (1 = busiest). They are not attack counts. Days are UTC. This is traffic leaving Palestinian networks, not attacks on Palestinian sites. Palestine ranks 97 of 200 countries as a source of attacks."
+   "ar": "قيم يومية نسبية من Cloudflare (1 = أكثر الأيام نشاطًا في الفترة). هي ليست أعداد هجمات. الأيام بتوقيت UTC. تخص الهجمات الصادرة من الشبكات الفلسطينية، لا الهجمات على مواقع فلسطينية. ترتيب فلسطين كمصدر للهجمات: 98 من 200 دولة.",
+   "en": "Daily values from Cloudflare, relative to the busiest day in the period (1 = busiest). They are not attack counts. Days are UTC. This is traffic leaving Palestinian networks, not attacks on Palestinian sites. Palestine ranks 98 of 200 countries as a source of attacks."
   },
   "source": "Cloudflare Radar",
   "normalization": "MIN0_MAX",
@@ -206,7 +206,7 @@
     "value": 0.678106
    }
   ],
-  "updated": "2026-12-19T16:47:18+00:00",
+  "updated": "2026-12-19T21:02:15+00:00",
   "stale": false
  },
  "sectors": {
@@ -327,9 +327,9 @@
  ],
  "threat_basis": null,
  "sources_updated": {
-  "cloudflare": "2026-12-19T16:47:18+00:00",
-  "cloudflare_target": "2026-12-19T16:47:31+00:00",
-  "cloudflare_outages": "2026-12-19T16:47:32+00:00",
+  "cloudflare": "2026-12-19T21:02:15+00:00",
+  "cloudflare_target": "2026-12-19T21:02:21+00:00",
+  "cloudflare_outages": "2026-12-19T21:02:22+00:00",
   "abusech": "2026-12-14T10:43:31+00:00",
   "shodan": "2026-12-14T10:43:31+00:00",
   "shodan_exposure": "2026-12-14T10:43:33+00:00",
@@ -337,12 +337,12 @@
  },
  "signals": {
   "cloudflare": {
-   "share": 0.074859,
+   "share": 0.075156,
    "baseline": [
-    0.015676,
-    0.014795,
-    0.0192,
-    0.015255
+    0.015852,
+    0.014706,
+    0.019357,
+    0.015069
    ]
   },
   "urlhaus": {
@@ -354,7 +354,7 @@
  },
  "assessment": {
   "version": 1,
-  "assessed_at": "2026-12-19T17:29:30+00:00",
+  "assessed_at": "2026-12-19T21:42:48+00:00",
   "status": "insufficient",
   "score": null,
   "level": null,
@@ -420,11 +420,11 @@
      ]
     ],
     "included": true,
-    "updated": "2026-12-19T16:47:31+00:00",
-    "value": 4.84,
+    "updated": "2026-12-19T21:02:21+00:00",
+    "value": 4.861,
     "points": 100,
-    "current": 0.074859,
-    "usual": 0.0154655
+    "current": 0.075156,
+    "usual": 0.015460500000000002
    },
    {
     "id": "hudsonrock",
