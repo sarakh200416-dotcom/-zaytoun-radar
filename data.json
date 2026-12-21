@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updated": "2026-12-21T04:51:24+00:00",
+ "updated": "2026-12-21T14:41:41+00:00",
  "threat_level": null,
  "metrics": [
   {
@@ -60,7 +60,7 @@
     "en": "Average attack activity from Palestinian networks, last 7 days (Cloudflare relative value, 1 = busiest day in 30 days)"
    },
    "source": "Cloudflare Radar",
-   "updated": "2026-12-21T04:51:18+00:00",
+   "updated": "2026-12-21T14:41:35+00:00",
    "stale": false
   },
   {
@@ -69,18 +69,18 @@
    "unit": "%",
    "change": null,
    "label": {
-    "ar": "نسبة الهجمات العالمية التي استهدفت مواقع مسجّلة في فلسطين على Cloudflare خلال آخر 7 أيام. المرتبة عالميًا: 60 من 200 دولة",
-    "en": "Palestine's share of worldwide web attacks on Cloudflare sites, 7 days (rank 60 of 200)"
+    "ar": "نسبة الهجمات العالمية التي استهدفت مواقع مسجّلة في فلسطين على Cloudflare خلال آخر 7 أيام. المرتبة عالميًا: 61 من 200 دولة",
+    "en": "Palestine's share of worldwide web attacks on Cloudflare sites, 7 days (rank 61 of 200)"
    },
    "source": "Cloudflare Radar",
-   "updated": "2026-12-21T04:51:24+00:00",
+   "updated": "2026-12-21T14:41:41+00:00",
    "stale": false
   }
  ],
  "trend": {
   "label": {
-   "ar": "قيم يومية نسبية من Cloudflare (1 = أكثر الأيام نشاطًا في الفترة). هي ليست أعداد هجمات. الأيام بتوقيت UTC. تخص الهجمات الصادرة من الشبكات الفلسطينية، لا الهجمات على مواقع فلسطينية. ترتيب فلسطين كمصدر للهجمات: 99 من 200 دولة.",
-   "en": "Daily values from Cloudflare, relative to the busiest day in the period (1 = busiest). They are not attack counts. Days are UTC. This is traffic leaving Palestinian networks, not attacks on Palestinian sites. Palestine ranks 99 of 200 countries as a source of attacks."
+   "ar": "قيم يومية نسبية من Cloudflare (1 = أكثر الأيام نشاطًا في الفترة). هي ليست أعداد هجمات. الأيام بتوقيت UTC. تخص الهجمات الصادرة من الشبكات الفلسطينية، لا الهجمات على مواقع فلسطينية. ترتيب فلسطين كمصدر للهجمات: 100 من 200 دولة.",
+   "en": "Daily values from Cloudflare, relative to the busiest day in the period (1 = busiest). They are not attack counts. Days are UTC. This is traffic leaving Palestinian networks, not attacks on Palestinian sites. Palestine ranks 100 of 200 countries as a source of attacks."
   },
   "source": "Cloudflare Radar",
   "normalization": "MIN0_MAX",
@@ -206,7 +206,7 @@
     "value": 0.7503
    }
   ],
-  "updated": "2026-12-21T04:51:18+00:00",
+  "updated": "2026-12-21T14:41:35+00:00",
   "stale": false
  },
  "sectors": {
@@ -327,9 +327,9 @@
  ],
  "threat_basis": null,
  "sources_updated": {
-  "cloudflare": "2026-12-21T04:51:18+00:00",
-  "cloudflare_target": "2026-12-21T04:51:24+00:00",
-  "cloudflare_outages": "2026-12-21T04:51:24+00:00",
+  "cloudflare": "2026-12-21T14:41:35+00:00",
+  "cloudflare_target": "2026-12-21T14:41:41+00:00",
+  "cloudflare_outages": "2026-12-21T14:41:41+00:00",
   "abusech": "2026-12-14T10:43:31+00:00",
   "shodan": "2026-12-14T10:43:31+00:00",
   "shodan_exposure": "2026-12-14T10:43:33+00:00",
@@ -337,12 +337,12 @@
  },
  "signals": {
   "cloudflare": {
-   "share": 0.075354,
+   "share": 0.074943,
    "baseline": [
-    0.015925,
-    0.013903,
-    0.019351,
-    0.01654
+    0.016124,
+    0.013856,
+    0.017713,
+    0.016759
    ]
   },
   "urlhaus": {
@@ -354,7 +354,7 @@
  },
  "assessment": {
   "version": 1,
-  "assessed_at": "2026-12-21T05:33:17+00:00",
+  "assessed_at": "2026-12-21T15:14:03+00:00",
   "status": "insufficient",
   "score": null,
   "level": null,
@@ -420,11 +420,11 @@
      ]
     ],
     "included": true,
-    "updated": "2026-12-21T04:51:24+00:00",
-    "value": 4.642,
+    "updated": "2026-12-21T14:41:41+00:00",
+    "value": 4.558,
     "points": 100,
-    "current": 0.075354,
-    "usual": 0.0162325
+    "current": 0.074943,
+    "usual": 0.016441499999999998
    },
    {
     "id": "hudsonrock",
