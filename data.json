@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updated": "2026-12-26T21:34:49+00:00",
+ "updated": "2026-12-27T05:02:35+00:00",
  "threat_level": null,
  "metrics": [
   {
@@ -52,20 +52,20 @@
   },
   {
    "id": "attack_trend",
-   "value": 0.776,
+   "value": 0.763,
    "unit": "",
-   "change": -0.7,
+   "change": -2.2,
    "label": {
     "ar": "متوسط نشاط الهجمات الصادرة من الشبكات الفلسطينية، آخر 7 أيام (قيمة نسبية من Cloudflare، 1 = أعلى يوم في 30 يومًا)",
     "en": "Average attack activity from Palestinian networks, last 7 days (Cloudflare relative value, 1 = busiest day in 30 days)"
    },
    "source": "Cloudflare Radar",
-   "updated": "2026-12-26T21:34:43+00:00",
+   "updated": "2026-12-27T05:02:29+00:00",
    "stale": false
   },
   {
    "id": "attacks",
-   "value": 0.015,
+   "value": 0.016,
    "unit": "%",
    "change": null,
    "label": {
@@ -73,7 +73,7 @@
     "en": "Palestine's share of worldwide web attacks on Cloudflare sites, 7 days (rank 84 of 200)"
    },
    "source": "Cloudflare Radar",
-   "updated": "2026-12-26T21:34:48+00:00",
+   "updated": "2026-12-27T05:02:35+00:00",
    "stale": false
   }
  ],
@@ -85,10 +85,6 @@
   "source": "Cloudflare Radar",
   "normalization": "MIN0_MAX",
   "points": [
-   {
-    "date": "2026-11-26",
-    "value": 0.986638
-   },
    {
     "date": "2026-11-27",
     "value": 0.998125
@@ -204,9 +200,13 @@
    {
     "date": "2026-12-25",
     "value": 0.751454
+   },
+   {
+    "date": "2026-12-26",
+    "value": 0.682336
    }
   ],
-  "updated": "2026-12-26T21:34:43+00:00",
+  "updated": "2026-12-27T05:02:29+00:00",
   "stale": false
  },
  "sectors": {
@@ -327,9 +327,9 @@
  ],
  "threat_basis": null,
  "sources_updated": {
-  "cloudflare": "2026-12-26T21:34:43+00:00",
-  "cloudflare_target": "2026-12-26T21:34:48+00:00",
-  "cloudflare_outages": "2026-12-26T21:34:49+00:00",
+  "cloudflare": "2026-12-27T05:02:29+00:00",
+  "cloudflare_target": "2026-12-27T05:02:35+00:00",
+  "cloudflare_outages": "2026-12-27T05:02:35+00:00",
   "abusech": "2026-12-14T10:43:31+00:00",
   "shodan": "2026-12-14T10:43:31+00:00",
   "shodan_exposure": "2026-12-14T10:43:33+00:00",
@@ -337,12 +337,12 @@
  },
  "signals": {
   "cloudflare": {
-   "share": 0.015402,
+   "share": 0.015516,
    "baseline": [
-    0.074614,
-    0.015852,
-    0.014706,
-    0.019357
+    0.074523,
+    0.015573,
+    0.014346,
+    0.019181
    ]
   },
   "urlhaus": {
@@ -354,7 +354,7 @@
  },
  "assessment": {
   "version": 1,
-  "assessed_at": "2026-12-26T22:15:14+00:00",
+  "assessed_at": "2026-12-27T05:42:10+00:00",
   "status": "insufficient",
   "score": null,
   "level": null,
@@ -420,11 +420,11 @@
      ]
     ],
     "included": true,
-    "updated": "2026-12-26T21:34:48+00:00",
-    "value": 0.875,
+    "updated": "2026-12-27T05:02:35+00:00",
+    "value": 0.893,
     "points": 0,
-    "current": 0.015402,
-    "usual": 0.017604500000000002
+    "current": 0.015516,
+    "usual": 0.017377
    },
    {
     "id": "hudsonrock",
