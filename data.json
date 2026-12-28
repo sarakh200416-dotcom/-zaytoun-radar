@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updated": "2026-12-27T21:59:29+00:00",
+ "updated": "2026-12-28T05:36:33+00:00",
  "threat_level": null,
  "metrics": [
   {
@@ -52,15 +52,15 @@
   },
   {
    "id": "attack_trend",
-   "value": 0.763,
+   "value": 0.765,
    "unit": "",
-   "change": -2.2,
+   "change": -0.6,
    "label": {
     "ar": "متوسط نشاط الهجمات الصادرة من الشبكات الفلسطينية، آخر 7 أيام (قيمة نسبية من Cloudflare، 1 = أعلى يوم في 30 يومًا)",
     "en": "Average attack activity from Palestinian networks, last 7 days (Cloudflare relative value, 1 = busiest day in 30 days)"
    },
    "source": "Cloudflare Radar",
-   "updated": "2026-12-27T21:59:24+00:00",
+   "updated": "2026-12-28T05:36:26+00:00",
    "stale": false
   },
   {
@@ -69,26 +69,22 @@
    "unit": "%",
    "change": null,
    "label": {
-    "ar": "نسبة الهجمات العالمية التي استهدفت مواقع مسجّلة في فلسطين على Cloudflare خلال آخر 7 أيام. المرتبة عالميًا: 84 من 200 دولة",
-    "en": "Palestine's share of worldwide web attacks on Cloudflare sites, 7 days (rank 84 of 200)"
+    "ar": "نسبة الهجمات العالمية التي استهدفت مواقع مسجّلة في فلسطين على Cloudflare خلال آخر 7 أيام. المرتبة عالميًا: 82 من 200 دولة",
+    "en": "Palestine's share of worldwide web attacks on Cloudflare sites, 7 days (rank 82 of 200)"
    },
    "source": "Cloudflare Radar",
-   "updated": "2026-12-27T21:59:29+00:00",
+   "updated": "2026-12-28T05:36:33+00:00",
    "stale": false
   }
  ],
  "trend": {
   "label": {
-   "ar": "قيم يومية نسبية من Cloudflare (1 = أكثر الأيام نشاطًا في الفترة). هي ليست أعداد هجمات. الأيام بتوقيت UTC. تخص الهجمات الصادرة من الشبكات الفلسطينية، لا الهجمات على مواقع فلسطينية. ترتيب فلسطين كمصدر للهجمات: 104 من 200 دولة.",
-   "en": "Daily values from Cloudflare, relative to the busiest day in the period (1 = busiest). They are not attack counts. Days are UTC. This is traffic leaving Palestinian networks, not attacks on Palestinian sites. Palestine ranks 104 of 200 countries as a source of attacks."
+   "ar": "قيم يومية نسبية من Cloudflare (1 = أكثر الأيام نشاطًا في الفترة). هي ليست أعداد هجمات. الأيام بتوقيت UTC. تخص الهجمات الصادرة من الشبكات الفلسطينية، لا الهجمات على مواقع فلسطينية. ترتيب فلسطين كمصدر للهجمات: 105 من 200 دولة.",
+   "en": "Daily values from Cloudflare, relative to the busiest day in the period (1 = busiest). They are not attack counts. Days are UTC. This is traffic leaving Palestinian networks, not attacks on Palestinian sites. Palestine ranks 105 of 200 countries as a source of attacks."
   },
   "source": "Cloudflare Radar",
   "normalization": "MIN0_MAX",
   "points": [
-   {
-    "date": "2026-11-27",
-    "value": 0.998125
-   },
    {
     "date": "2026-11-28",
     "value": 0.967748
@@ -204,9 +200,13 @@
    {
     "date": "2026-12-26",
     "value": 0.682336
+   },
+   {
+    "date": "2026-12-27",
+    "value": 0.759241
    }
   ],
-  "updated": "2026-12-27T21:59:24+00:00",
+  "updated": "2026-12-28T05:36:26+00:00",
   "stale": false
  },
  "sectors": {
@@ -327,9 +327,9 @@
  ],
  "threat_basis": null,
  "sources_updated": {
-  "cloudflare": "2026-12-27T21:59:24+00:00",
-  "cloudflare_target": "2026-12-27T21:59:29+00:00",
-  "cloudflare_outages": "2026-12-27T21:59:29+00:00",
+  "cloudflare": "2026-12-28T05:36:26+00:00",
+  "cloudflare_target": "2026-12-28T05:36:33+00:00",
+  "cloudflare_outages": "2026-12-28T05:36:33+00:00",
   "abusech": "2026-12-14T10:43:31+00:00",
   "shodan": "2026-12-14T10:43:31+00:00",
   "shodan_exposure": "2026-12-14T10:43:33+00:00",
@@ -337,12 +337,12 @@
  },
  "signals": {
   "cloudflare": {
-   "share": 0.014591,
+   "share": 0.014985,
    "baseline": [
-    0.074771,
-    0.015986,
-    0.014195,
-    0.019513
+    0.074041,
+    0.015936,
+    0.013894,
+    0.017925
    ]
   },
   "urlhaus": {
@@ -354,7 +354,7 @@
  },
  "assessment": {
   "version": 1,
-  "assessed_at": "2026-12-27T22:41:50+00:00",
+  "assessed_at": "2026-12-28T06:15:31+00:00",
   "status": "insufficient",
   "score": null,
   "level": null,
@@ -420,11 +420,11 @@
      ]
     ],
     "included": true,
-    "updated": "2026-12-27T21:59:29+00:00",
-    "value": 0.822,
+    "updated": "2026-12-28T05:36:33+00:00",
+    "value": 0.885,
     "points": 0,
-    "current": 0.014591,
-    "usual": 0.0177495
+    "current": 0.014985,
+    "usual": 0.0169305
    },
    {
     "id": "hudsonrock",
