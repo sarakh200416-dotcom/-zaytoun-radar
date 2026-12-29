@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updated": "2026-12-28T15:58:24+00:00",
+ "updated": "2026-12-29T01:38:20+00:00",
  "threat_level": null,
  "metrics": [
   {
@@ -60,7 +60,7 @@
     "en": "Average attack activity from Palestinian networks, last 7 days (Cloudflare relative value, 1 = busiest day in 30 days)"
    },
    "source": "Cloudflare Radar",
-   "updated": "2026-12-28T15:58:18+00:00",
+   "updated": "2026-12-29T01:38:15+00:00",
    "stale": false
   },
   {
@@ -73,7 +73,7 @@
     "en": "Palestine's share of worldwide web attacks on Cloudflare sites, 7 days (rank 82 of 200)"
    },
    "source": "Cloudflare Radar",
-   "updated": "2026-12-28T15:58:23+00:00",
+   "updated": "2026-12-29T01:38:19+00:00",
    "stale": false
   }
  ],
@@ -85,10 +85,6 @@
   "source": "Cloudflare Radar",
   "normalization": "MIN0_MAX",
   "points": [
-   {
-    "date": "2026-11-28",
-    "value": 0.967748
-   },
    {
     "date": "2026-11-29",
     "value": 0.831963
@@ -206,7 +202,7 @@
     "value": 0.759241
    }
   ],
-  "updated": "2026-12-28T15:58:18+00:00",
+  "updated": "2026-12-29T01:38:15+00:00",
   "stale": false
  },
  "sectors": {
@@ -327,9 +323,9 @@
  ],
  "threat_basis": null,
  "sources_updated": {
-  "cloudflare": "2026-12-28T15:58:18+00:00",
-  "cloudflare_target": "2026-12-28T15:58:23+00:00",
-  "cloudflare_outages": "2026-12-28T15:58:24+00:00",
+  "cloudflare": "2026-12-29T01:38:15+00:00",
+  "cloudflare_target": "2026-12-29T01:38:19+00:00",
+  "cloudflare_outages": "2026-12-29T01:38:20+00:00",
   "abusech": "2026-12-14T10:43:31+00:00",
   "shodan": "2026-12-14T10:43:31+00:00",
   "shodan_exposure": "2026-12-14T10:43:33+00:00",
@@ -337,12 +333,12 @@
  },
  "signals": {
   "cloudflare": {
-   "share": 0.014838,
+   "share": 0.014925,
    "baseline": [
-    0.073677,
-    0.016145,
-    0.013948,
-    0.017644
+    0.07253,
+    0.016128,
+    0.014363,
+    0.016425
    ]
   },
   "urlhaus": {
@@ -354,7 +350,7 @@
  },
  "assessment": {
   "version": 1,
-  "assessed_at": "2026-12-28T16:37:24+00:00",
+  "assessed_at": "2026-12-29T02:18:13+00:00",
   "status": "insufficient",
   "score": null,
   "level": null,
@@ -420,11 +416,11 @@
      ]
     ],
     "included": true,
-    "updated": "2026-12-28T15:58:23+00:00",
-    "value": 0.878,
+    "updated": "2026-12-29T01:38:19+00:00",
+    "value": 0.917,
     "points": 0,
-    "current": 0.014838,
-    "usual": 0.0168945
+    "current": 0.014925,
+    "usual": 0.0162765
    },
    {
     "id": "hudsonrock",
